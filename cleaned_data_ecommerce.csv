@@ -1,0 +1,251 @@
+id,name,description,price,rating,category,in_stock,tags,all_reviews
+P-0001,BlenderSeries 7,Provides comfort and performance at an affordable price.,PKR 8551,4.1,Fashion Women Fitness,True,"['smart', 'style', 'tech', 'home']",Color is not the same as shown | Could be better | Fast delivery
+2,Wireless EarbudsElite,Latest model with improved performance.,PKR 5028,4.0,Fashion Men,True,"['smart', 'fitness', 'wireless']",Could be better
+3,Gaming MousePro,"Perfect for daily use, available in multiple sizes.",PKR 4947,3.8,Books Footwear,True,"['home', 'bluetooth', 'sports']",Good quality | Color is not the same as shown | Fast delivery
+p4,Smart WatchElite,Provides comfort and performance at an affordable price.,PKR 2956,4.0,Sports,True,"['decor', 'sports']",Highly recommend | Could be better
+5,Gaming MouseSeries 7,Latest model with improved performance.,PKR 7546,3.0,Electronics > Gaming,True,"['decor', 'fitness']",Very comfortable | Not worth the price | Excellent performance
+p6,Smart WatchSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 9747,4.5,Books > Kitchen,True,"['style', 'bluetooth', 'eco', 'tech']",Great product! | Could be better | Color is not the same as shown
+p7,Smart Watch,High quality product with excellent durability.,PKR 4703,4.4,Electronics,True,"['sports', 'fitness', 'style']",no comment
+8,Toy CarX,Provides comfort and performance at an affordable price.,PKR 6317,3.2,Electronics,True,"['home', 'wireless', 'tech', 'eco']",no comment
+9,Wireless EarbudsSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 9942,4.6,Fashion Women Skincare,True,"['decor', 'style', 'bluetooth', 'wireless']",Color is not the same as shown | Highly recommend | Great product!
+P-0010,LED LampX,High quality product with excellent durability.,PKR 5940,3.0,Electronics,True,"['fitness', 'home', 'sports', 'bluetooth']",no comment
+P-0011,Running Shoes,"Perfect for daily use, available in multiple sizes.",PKR 9169,4.0,Fashion Men Outdoor,True,"['decor', 'style', 'tech']",Poor battery life | Poor battery life
+p12,Smart WatchPro,Provides comfort and performance at an affordable price.,PKR 5833,4.1,Fashion Men > Novels,True,"['style', 'home', 'sports', 'smart']",Good quality | Could be better
+13,LED LampPro,Provides comfort and performance at an affordable price.,PKR 7005,3.8,Fashion Women Outdoor,True,"['style', 'smart', 'fitness', 'home']",Excellent performance
+P-0014,Gaming MouseMax,"Eco-friendly materials, lightweight and stylish.",PKR 6831,3.3,Electronics Fitness,True,"['style', 'smart', 'decor', 'sports']",Excellent performance | Great product! | Great product!
+15,Smart WatchMax,"Perfect for daily use, available in multiple sizes.",PKR 3098,3.6,Books,True,"['bluetooth', 'sports']",Good quality
+16,Yoga MatSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 9444,3.8,Fashion Women,True,"['wireless', 'sports']",Color is not the same as shown | Fast delivery
+p17,Yoga MatElite,Provides comfort and performance at an affordable price.,PKR 7580,4.4,Sports,True,"['home', 'smart']",Great product! | Color is not the same as shown | Good quality
+p18,Toy Car,High quality product with excellent durability.,PKR 1714,4.7,Fashion Men Kitchen,True,"['smart', 'tech']",no comment
+P-0019,Fiction BookMax,Provides comfort and performance at an affordable price.,PKR 4331,3.0,Fashion Men > Wearable,True,"['bluetooth', 'fitness', 'decor']",no comment
+p20,Wireless EarbudsSeries 7,High quality product with excellent durability.,PKR 8506,3.4,Beauty > Wearable,True,"['bluetooth', 'home']",Very comfortable
+21,Face CreamPro,"Eco-friendly materials, lightweight and stylish.",PKR 2183,4.7,Toys Novels,True,"['bluetooth', 'style', 'wireless', 'sports']",no comment
+p22,Gaming MousePro,Latest model with improved performance.,PKR 5754,4.5,Toys,True,"['tech', 'style', 'bluetooth', 'decor']",Could be better | Not worth the price
+23,Blender,Latest model with improved performance.,PKR 5011,3.2,Books,True,"['tech', 'eco']",Poor battery life | Color is not the same as shown
+p24,Face CreamSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 4726,3.1,Sports Gaming,True,"['tech', 'fitness', 'decor']",Very comfortable
+P-0025,Running ShoesMax,High quality product with excellent durability.,PKR 3300,3.1,Electronics,True,"['wireless', 'style', 'decor']",Highly recommend
+26,Smart WatchSeries 7,High quality product with excellent durability.,PKR 5375,3.2,Toys,True,"['fitness', 'eco', 'sports']",Excellent performance | Good quality
+P-0027,Yoga Mat,Latest model with improved performance.,PKR 1707,4.7,Toys Fitness,True,"['bluetooth', 'fitness']",Great product! | Not worth the price
+p28,Fiction BookX,"Eco-friendly materials, lightweight and stylish.",PKR 5078,4.5,Sports Gaming,True,"['fitness', 'smart']",Very comfortable | Fast delivery | Great product!
+P-0029,Toy CarSeries 7,High quality product with excellent durability.,PKR 1532,4.2,Fashion Women Wearable,True,"['tech', 'smart']",Good quality | Highly recommend
+30,LED LampPro,Latest model with improved performance.,PKR 1730,4.5,Electronics,True,"['decor', 'bluetooth', 'sports', 'tech']",Could be better | Poor battery life | Highly recommend
+31,Wireless EarbudsSeries 7,Provides comfort and performance at an affordable price.,PKR 2323,3.4,Beauty Footwear,True,"['smart', 'fitness', 'tech']",no comment
+P-0032,Face CreamMax,"Eco-friendly materials, lightweight and stylish.",PKR 6313,4.6,Toys Gaming,True,"['eco', 'smart', 'decor', 'wireless']",Fast delivery | Not worth the price
+p33,Running ShoesSeries 7,Provides comfort and performance at an affordable price.,PKR 9730,4.5,Fashion Men Educational,True,"['home', 'decor', 'bluetooth']",Not worth the price | Could be better
+P-0034,Face CreamPro,Latest model with improved performance.,PKR 8070,4.7,Beauty Outdoor,True,"['eco', 'tech', 'fitness']",Excellent performance | Poor battery life
+P-0035,Fiction Book,"Eco-friendly materials, lightweight and stylish.",PKR 8809,5.0,Home Appliances Skincare,True,"['tech', 'bluetooth']",Not worth the price | Color is not the same as shown
+p36,Yoga Mat,Latest model with improved performance.,PKR 5000,3.2,Fashion Women Gaming,True,"['tech', 'fitness', 'wireless']",Great product! | Color is not the same as shown | Could be better
+37,Face CreamMax,"Eco-friendly materials, lightweight and stylish.",PKR 2856,4.9,Fashion Men Novels,True,"['style', 'decor', 'tech', 'eco']",no comment
+p38,Running ShoesMax,Provides comfort and performance at an affordable price.,PKR 3617,4.5,Home Appliances,True,"['home', 'tech']",Good quality | Excellent performance
+39,Gaming MouseX,"Eco-friendly materials, lightweight and stylish.",PKR 7168,4.6,Electronics > Outdoor,True,"['tech', 'bluetooth']",Great product! | Color is not the same as shown | Not worth the price
+P-0040,Toy CarSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 5802,4.0,Fashion Women Skincare,True,"['bluetooth', 'style', 'home']",Not worth the price | Could be better | Great product!
+p41,Face Cream,High quality product with excellent durability.,PKR 8710,4.5,Books Gaming,True,"['smart', 'decor']",no comment
+42,Wireless EarbudsSeries 7,High quality product with excellent durability.,PKR 2045,4.1,Books Footwear,True,"['sports', 'fitness']",Color is not the same as shown | Poor battery life
+43,Toy Car,"Perfect for daily use, available in multiple sizes.",PKR 2777,3.5,Fashion Women Kitchen,True,"['eco', 'smart', 'tech', 'fitness']",Color is not the same as shown
+P-0044,Toy Car,"Perfect for daily use, available in multiple sizes.",PKR 8541,3.1,Electronics > Wearable,True,"['fitness', 'eco', 'bluetooth']",Great product! | Very comfortable
+P-0045,Yoga MatSeries 7,Provides comfort and performance at an affordable price.,PKR 1702,4.1,Toys Novels,True,"['fitness', 'eco', 'wireless', 'smart']",Very comfortable | Good quality | Excellent performance
+46,Wireless Earbuds,High quality product with excellent durability.,PKR 1554,3.9,Fashion Women Skincare,True,"['sports', 'decor']",no comment
+47,Face Cream,"Perfect for daily use, available in multiple sizes.",PKR 1086,4.7,Books > Footwear,True,"['sports', 'eco', 'smart']",no comment
+48,LED LampSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 8031,3.9,Toys > Wearable,True,"['eco', 'tech', 'bluetooth']",Very comfortable
+p49,Gaming MouseMax,"Eco-friendly materials, lightweight and stylish.",PKR 2328,3.0,Fashion Men Outdoor,True,"['home', 'style', 'fitness']",Poor battery life | Could be better | Color is not the same as shown
+P-0050,Wireless Earbuds,"Eco-friendly materials, lightweight and stylish.",PKR 3669,3.2,Electronics > Gaming,True,"['wireless', 'fitness', 'eco']",Very comfortable
+51,Yoga Mat,Latest model with improved performance.,PKR 8043,3.4,Home Appliances > Footwear,True,"['decor', 'wireless', 'sports', 'smart']",no comment
+p52,BlenderMax,Latest model with improved performance.,PKR 6595,4.5,Books,True,"['home', 'style', 'sports']",Not worth the price | Could be better | Not worth the price
+P-0053,Face CreamMax,Latest model with improved performance.,PKR 6475,3.8,Beauty Fitness,True,"['home', 'sports', 'smart', 'decor']",Excellent performance
+p54,Yoga MatSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 1251,3.2,Electronics > Wearable,True,"['wireless', 'smart', 'style', 'eco']",Could be better
+p55,Toy CarX,Provides comfort and performance at an affordable price.,PKR 1366,3.4,Electronics,True,"['bluetooth', 'eco', 'sports', 'fitness']",Could be better | Very comfortable | Very comfortable
+p56,Wireless Earbuds,Provides comfort and performance at an affordable price.,PKR 2109,3.5,Fashion Men,True,"['smart', 'bluetooth', 'home', 'wireless']",Could be better | Excellent performance
+p57,Wireless EarbudsX,Provides comfort and performance at an affordable price.,PKR 6476,4.7,Books Fitness,True,"['eco', 'style', 'smart', 'bluetooth']",Great product! | Fast delivery
+P-0058,Toy Car,Latest model with improved performance.,PKR 3805,3.7,Books > Wearable,True,"['smart', 'bluetooth', 'decor', 'eco']",no comment
+p59,Fiction BookX,"Perfect for daily use, available in multiple sizes.",PKR 7649,3.8,Sports,True,"['style', 'wireless']",Good quality | Not worth the price | Color is not the same as shown
+p60,Gaming MouseX,"Perfect for daily use, available in multiple sizes.",PKR 1808,4.1,Books > Kitchen,True,"['decor', 'style']",Great product! | Very comfortable
+61,Running Shoes,Latest model with improved performance.,PKR 6572,3.7,Beauty Kitchen,True,"['style', 'sports', 'wireless', 'tech']",no comment
+P-0062,Wireless EarbudsX,"Eco-friendly materials, lightweight and stylish.",PKR 7783,3.4,Electronics,True,"['sports', 'bluetooth', 'style']",Good quality
+63,LED Lamp,High quality product with excellent durability.,PKR 4205,4.7,Home Appliances,True,"['style', 'fitness']",Fast delivery | Great product! | Highly recommend
+P-0064,Smart WatchX,High quality product with excellent durability.,PKR 6887,3.5,Books,True,"['home', 'sports', 'decor']",Highly recommend | Excellent performance | Not worth the price
+p65,Fiction BookPro,"Eco-friendly materials, lightweight and stylish.",PKR 5163,3.1,Sports > Wearable,True,"['tech', 'sports']",Excellent performance | Good quality | Highly recommend
+P-0066,Fiction Book,Latest model with improved performance.,PKR 6340,3.1,Electronics Educational,True,"['eco', 'tech']",Could be better | Could be better | Good quality
+p67,Toy CarSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 6614,4.2,Beauty Outdoor,True,"['fitness', 'decor']",no comment
+p68,Toy CarSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 1051,4.2,Sports Skincare,True,"['eco', 'smart', 'tech']",Highly recommend | Good quality
+P-0069,BlenderX,Latest model with improved performance.,PKR 4072,4.4,Toys > Footwear,True,"['fitness', 'sports']",Highly recommend | Poor battery life | Very comfortable
+P-0070,Fiction BookSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 7016,3.4,Fashion Men,True,"['home', 'eco']",Highly recommend | Could be better | Not worth the price
+71,Gaming MouseSeries 7,Latest model with improved performance.,PKR 3186,3.3,Beauty Fitness,True,"['eco', 'smart', 'tech']",Poor battery life | Poor battery life | Excellent performance
+72,Yoga MatX,High quality product with excellent durability.,PKR 2588,3.7,Electronics,True,"['bluetooth', 'decor', 'eco']",Highly recommend
+p73,Face CreamSeries 7,Latest model with improved performance.,PKR 1170,4.0,Books,True,"['bluetooth', 'fitness', 'wireless', 'style']",Excellent performance
+P-0074,Wireless EarbudsSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 5450,4.7,Fashion Women > Novels,True,"['wireless', 'eco', 'bluetooth']",no comment
+p75,Toy Car,"Perfect for daily use, available in multiple sizes.",PKR 5661,3.5,Home Appliances > Audio,True,"['home', 'wireless', 'tech']",Excellent performance
+76,Smart WatchMax,Provides comfort and performance at an affordable price.,PKR 8637,3.0,Sports > Fitness,True,"['tech', 'eco', 'fitness', 'sports']",Highly recommend
+77,Face CreamMax,Latest model with improved performance.,PKR 9705,4.8,Home Appliances > Fitness,True,"['home', 'style']",no comment
+p78,LED LampMax,High quality product with excellent durability.,PKR 6139,4.3,Electronics,True,"['wireless', 'style', 'bluetooth']",Very comfortable | Color is not the same as shown | Very comfortable
+79,Fiction Book,"Perfect for daily use, available in multiple sizes.",PKR 7181,4.7,Beauty > Fitness,True,"['tech', 'home']",no comment
+80,Yoga MatX,High quality product with excellent durability.,PKR 7159,3.4,Electronics > Educational,True,"['style', 'bluetooth', 'home', 'fitness']",no comment
+81,LED LampElite,"Eco-friendly materials, lightweight and stylish.",PKR 4127,3.6,Beauty > Footwear,True,"['smart', 'decor']",no comment
+82,Running ShoesPro,"Eco-friendly materials, lightweight and stylish.",PKR 8606,3.2,Books > Footwear,True,"['home', 'wireless', 'fitness']",no comment
+83,BlenderElite,"Eco-friendly materials, lightweight and stylish.",PKR 6462,4.4,Electronics Gaming,True,"['sports', 'tech']",Color is not the same as shown | Very comfortable | Could be better
+84,Face Cream,"Perfect for daily use, available in multiple sizes.",PKR 8206,3.9,Fashion Women,True,"['sports', 'wireless', 'fitness']",no comment
+p85,Running ShoesX,"Eco-friendly materials, lightweight and stylish.",PKR 2581,4.7,Beauty > Wearable,True,"['eco', 'tech', 'bluetooth']",Poor battery life
+86,Yoga MatSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 4517,3.7,Home Appliances Audio,True,"['fitness', 'decor']",Highly recommend | Color is not the same as shown
+P-0087,LED Lamp,"Eco-friendly materials, lightweight and stylish.",PKR 5146,4.4,Home Appliances > Audio,True,"['fitness', 'wireless']",Not worth the price | Color is not the same as shown | Not worth the price
+P-0088,Running Shoes,"Perfect for daily use, available in multiple sizes.",PKR 2333,3.4,Home Appliances Outdoor,True,"['style', 'fitness', 'decor']",no comment
+p89,BlenderX,Provides comfort and performance at an affordable price.,PKR 2783,3.6,Fashion Men,True,"['wireless', 'eco', 'smart']",Highly recommend | Poor battery life | Fast delivery
+p90,Running Shoes,Latest model with improved performance.,PKR 6978,3.3,Fashion Men,True,"['bluetooth', 'sports']",Fast delivery | Highly recommend | Excellent performance
+P-0091,Smart WatchSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 3129,3.2,Toys > Skincare,True,"['style', 'decor']",Poor battery life
+p92,BlenderMax,"Eco-friendly materials, lightweight and stylish.",PKR 3919,4.5,Sports > Outdoor,True,"['bluetooth', 'eco']",no comment
+93,Running Shoes,High quality product with excellent durability.,PKR 4294,4.6,Sports > Novels,True,"['bluetooth', 'wireless', 'home', 'tech']",Great product! | Could be better
+94,LED LampSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 7002,4.5,Fashion Women Novels,True,"['tech', 'style', 'smart']",Not worth the price | Color is not the same as shown | Excellent performance
+P-0095,BlenderElite,Latest model with improved performance.,PKR 5201,3.8,Sports Footwear,True,"['home', 'eco']",no comment
+p96,Wireless Earbuds,Latest model with improved performance.,PKR 8343,4.4,Fashion Men,True,"['style', 'decor', 'tech']",no comment
+p97,Smart WatchPro,Provides comfort and performance at an affordable price.,PKR 3831,4.2,Toys Outdoor,True,"['wireless', 'bluetooth', 'fitness']",Excellent performance | Could be better
+p98,Gaming MouseSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 2370,4.7,Electronics,True,"['wireless', 'home']",no comment
+p99,Fiction Book,Provides comfort and performance at an affordable price.,PKR 7790,4.8,Fashion Men Audio,True,"['tech', 'sports', 'style']",Good quality | Highly recommend
+p100,Yoga MatX,"Perfect for daily use, available in multiple sizes.",PKR 3926,3.5,Toys,True,"['fitness', 'wireless', 'style']",Fast delivery | Fast delivery | Color is not the same as shown
+101,Running Shoes,Provides comfort and performance at an affordable price.,PKR 2061,3.7,Sports Novels,True,"['style', 'decor', 'wireless']",no comment
+102,Running ShoesSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 5605,3.7,Fashion Men Educational,True,"['smart', 'sports', 'fitness']",Could be better
+103,Gaming MouseElite,Latest model with improved performance.,PKR 5253,3.9,Fashion Women > Wearable,True,"['sports', 'smart', 'eco']",Not worth the price
+p104,Toy CarMax,"Eco-friendly materials, lightweight and stylish.",PKR 7113,3.4,Toys,True,"['smart', 'wireless', 'fitness']",Could be better | Poor battery life
+p105,Gaming MouseSeries 7,High quality product with excellent durability.,PKR 5961,3.7,Fashion Men Skincare,True,"['bluetooth', 'sports']",Not worth the price | Poor battery life | Could be better
+106,Gaming Mouse,Latest model with improved performance.,PKR 4616,4.4,Fashion Men,True,"['sports', 'wireless', 'smart', 'tech']",Fast delivery | Could be better
+P-0107,Toy CarPro,Provides comfort and performance at an affordable price.,PKR 9464,3.9,Sports > Novels,True,"['smart', 'bluetooth']",Fast delivery
+p108,Gaming MouseSeries 7,Latest model with improved performance.,PKR 6187,4.8,Fashion Men > Gaming,True,"['wireless', 'home']",Color is not the same as shown | Poor battery life | Could be better
+P-0109,Yoga MatPro,Provides comfort and performance at an affordable price.,PKR 8391,3.9,Books,True,"['decor', 'bluetooth']",Could be better
+110,Smart WatchSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 5484,4.0,Fashion Women > Fitness,True,"['smart', 'bluetooth', 'fitness', 'sports']",Great product!
+P-0111,Fiction BookSeries 7,High quality product with excellent durability.,PKR 1135,3.4,Toys,True,"['eco', 'bluetooth']",no comment
+P-0112,Wireless EarbudsX,High quality product with excellent durability.,PKR 6553,3.1,Sports,True,"['home', 'sports']",no comment
+p113,Toy CarPro,"Eco-friendly materials, lightweight and stylish.",PKR 4875,5.0,Home Appliances Skincare,True,"['bluetooth', 'smart', 'style']",Good quality
+p114,Blender,Provides comfort and performance at an affordable price.,PKR 6453,4.5,Fashion Women,True,"['decor', 'tech', 'home']",Very comfortable | Not worth the price
+115,Gaming MousePro,"Eco-friendly materials, lightweight and stylish.",PKR 1396,3.7,Home Appliances Skincare,True,"['fitness', 'decor', 'sports', 'bluetooth']",Excellent performance | Great product! | Poor battery life
+p116,Toy CarX,"Eco-friendly materials, lightweight and stylish.",PKR 6313,3.7,Books,True,"['sports', 'eco', 'smart']",Highly recommend | Not worth the price
+117,Yoga MatElite,"Eco-friendly materials, lightweight and stylish.",PKR 8921,3.7,Books,True,"['bluetooth', 'home', 'sports']",Poor battery life | Great product! | Very comfortable
+P-0118,Smart WatchElite,"Perfect for daily use, available in multiple sizes.",PKR 1019,4.7,Fashion Men Footwear,True,"['decor', 'tech', 'eco', 'wireless']",no comment
+P-0119,Smart WatchMax,Latest model with improved performance.,PKR 8409,4.8,Beauty,True,"['bluetooth', 'decor', 'fitness']",Highly recommend | Color is not the same as shown | Poor battery life
+120,BlenderX,"Perfect for daily use, available in multiple sizes.",PKR 1455,4.7,Home Appliances > Footwear,True,"['tech', 'bluetooth', 'eco']",Color is not the same as shown
+p121,Running Shoes,Latest model with improved performance.,PKR 2288,4.4,Fashion Men,True,"['style', 'bluetooth', 'wireless', 'sports']",no comment
+122,LED LampMax,Provides comfort and performance at an affordable price.,PKR 7966,4.1,Fashion Women > Outdoor,True,"['smart', 'wireless']",Fast delivery | Highly recommend
+P-0123,Face CreamX,"Eco-friendly materials, lightweight and stylish.",PKR 9176,4.3,Beauty > Kitchen,True,"['smart', 'eco']",no comment
+124,LED LampPro,"Perfect for daily use, available in multiple sizes.",PKR 9295,4.9,Fashion Women > Skincare,True,"['fitness', 'wireless']",Good quality | Could be better | Could be better
+125,Running ShoesMax,Provides comfort and performance at an affordable price.,PKR 2266,3.3,Fashion Women,True,"['eco', 'fitness', 'wireless']",Could be better
+P-0126,Gaming Mouse,"Eco-friendly materials, lightweight and stylish.",PKR 8156,3.3,Fashion Men,True,"['smart', 'wireless']",Could be better | Not worth the price
+127,Smart Watch,"Eco-friendly materials, lightweight and stylish.",PKR 7749,4.9,Toys Audio,True,"['wireless', 'home', 'fitness', 'bluetooth']",Good quality
+P-0128,Running ShoesElite,Latest model with improved performance.,PKR 8890,4.3,Fashion Men Wearable,True,"['decor', 'home', 'eco', 'style']",Poor battery life | Very comfortable
+P-0129,Toy CarSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 6538,3.9,Fashion Men > Novels,True,"['smart', 'decor']",no comment
+P-0130,LED LampSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 8655,3.6,Electronics Footwear,True,"['smart', 'style', 'home']",Color is not the same as shown | Good quality
+p131,LED LampSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 2167,3.8,Sports Audio,True,"['smart', 'bluetooth', 'style', 'fitness']",no comment
+132,Wireless EarbudsMax,Latest model with improved performance.,PKR 3984,3.6,Home Appliances > Educational,True,"['sports', 'fitness', 'bluetooth']",Good quality
+P-0133,BlenderMax,"Perfect for daily use, available in multiple sizes.",PKR 9815,3.1,Fashion Women > Audio,True,"['tech', 'wireless']",Fast delivery | Could be better | Good quality
+P-0134,LED LampMax,"Eco-friendly materials, lightweight and stylish.",PKR 4199,3.8,Books > Educational,True,"['smart', 'bluetooth']",no comment
+P-0135,BlenderElite,"Eco-friendly materials, lightweight and stylish.",PKR 1005,3.8,Fashion Men Skincare,True,"['wireless', 'decor', 'eco']",no comment
+p136,BlenderPro,"Eco-friendly materials, lightweight and stylish.",PKR 9778,4.7,Beauty,True,"['style', 'fitness']",no comment
+p137,Running ShoesMax,Latest model with improved performance.,PKR 1620,3.6,Sports > Novels,True,"['sports', 'smart', 'decor']",Could be better | Could be better
+138,Smart WatchElite,Provides comfort and performance at an affordable price.,PKR 3368,3.1,Home Appliances Fitness,True,"['tech', 'sports', 'bluetooth', 'home']",no comment
+139,Fiction BookMax,Provides comfort and performance at an affordable price.,PKR 6048,3.8,Books,True,"['fitness', 'home', 'smart', 'sports']",no comment
+140,Toy CarElite,"Eco-friendly materials, lightweight and stylish.",PKR 6928,4.9,Beauty,True,"['decor', 'smart', 'bluetooth', 'fitness']",Could be better
+141,Toy CarSeries 7,High quality product with excellent durability.,PKR 7246,3.3,Beauty > Novels,True,"['wireless', 'style']",Very comfortable | Could be better | Excellent performance
+142,Smart WatchX,Latest model with improved performance.,PKR 5886,3.7,Beauty > Novels,True,"['style', 'fitness', 'sports', 'eco']",Fast delivery | Good quality
+p143,Fiction BookSeries 7,High quality product with excellent durability.,PKR 1177,4.2,Fashion Women,True,"['fitness', 'smart', 'bluetooth']",no comment
+p144,Running ShoesPro,High quality product with excellent durability.,PKR 6132,4.5,Electronics > Educational,True,"['decor', 'tech']",Highly recommend | Good quality
+p145,Wireless EarbudsX,"Eco-friendly materials, lightweight and stylish.",PKR 3547,3.8,Sports > Footwear,True,"['tech', 'smart', 'home', 'style']",no comment
+146,Fiction BookMax,Latest model with improved performance.,PKR 1940,3.5,Fashion Women,True,"['sports', 'home', 'eco']",Not worth the price
+p147,Wireless EarbudsX,"Perfect for daily use, available in multiple sizes.",PKR 8241,4.6,Books Novels,True,"['style', 'bluetooth', 'sports', 'fitness']",Good quality | Color is not the same as shown | Color is not the same as shown
+P-0148,Fiction BookPro,Latest model with improved performance.,PKR 7146,4.5,Home Appliances Fitness,True,"['style', 'smart', 'tech', 'fitness']",Very comfortable
+p149,Gaming MouseX,"Perfect for daily use, available in multiple sizes.",PKR 3200,3.8,Fashion Men Novels,True,"['sports', 'eco']",Very comfortable | Great product! | Very comfortable
+150,Face CreamElite,Latest model with improved performance.,PKR 1971,4.9,Home Appliances,True,"['wireless', 'bluetooth']",Could be better | Good quality | Good quality
+p151,Wireless EarbudsX,"Eco-friendly materials, lightweight and stylish.",PKR 7256,4.5,Sports Audio,True,"['eco', 'home']",Good quality | Very comfortable | Highly recommend
+p152,Running ShoesX,"Eco-friendly materials, lightweight and stylish.",PKR 9978,4.3,Toys Fitness,True,"['tech', 'home', 'fitness']",no comment
+153,Face CreamSeries 7,High quality product with excellent durability.,PKR 1460,3.3,Sports,True,"['fitness', 'style', 'tech']",Poor battery life | Great product!
+154,Yoga MatElite,"Perfect for daily use, available in multiple sizes.",PKR 3505,3.7,Home Appliances Skincare,True,"['home', 'tech', 'style', 'bluetooth']",no comment
+155,Smart WatchSeries 7,Latest model with improved performance.,PKR 2919,3.8,Electronics > Wearable,True,"['smart', 'sports']",Good quality | Very comfortable | Highly recommend
+p156,Yoga MatPro,Latest model with improved performance.,PKR 8826,3.2,Books Educational,True,"['style', 'wireless']",Color is not the same as shown | Could be better | Poor battery life
+157,Gaming MouseX,Provides comfort and performance at an affordable price.,PKR 6193,3.2,Home Appliances > Kitchen,True,"['tech', 'wireless', 'decor', 'smart']",Not worth the price
+158,Smart WatchX,High quality product with excellent durability.,PKR 3654,3.5,Home Appliances,True,"['wireless', 'fitness', 'home']",Very comfortable | Good quality | Could be better
+p159,Smart WatchMax,Provides comfort and performance at an affordable price.,PKR 6691,4.1,Beauty > Kitchen,True,"['bluetooth', 'tech']",Very comfortable | Very comfortable | Good quality
+P-0160,Wireless Earbuds,Latest model with improved performance.,PKR 3513,3.1,Home Appliances,True,"['sports', 'fitness']",Excellent performance | Excellent performance
+p161,Wireless EarbudsElite,"Perfect for daily use, available in multiple sizes.",PKR 2220,4.9,Beauty,True,"['home', 'eco', 'sports', 'decor']",Fast delivery
+p162,LED LampSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 7514,3.3,Home Appliances,True,"['eco', 'sports']",Could be better
+p163,BlenderX,Latest model with improved performance.,PKR 1215,3.8,Electronics,True,"['style', 'decor', 'eco']",Not worth the price | Highly recommend
+P-0164,Running Shoes,Provides comfort and performance at an affordable price.,PKR 5052,4.2,Fashion Women,True,"['sports', 'eco']",Excellent performance
+P-0165,Smart WatchSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 2835,4.3,Fashion Men,True,"['tech', 'smart']",no comment
+P-0166,Toy CarElite,Provides comfort and performance at an affordable price.,PKR 2895,4.7,Books Skincare,True,"['smart', 'bluetooth', 'home']",Poor battery life | Highly recommend
+P-0167,Face CreamX,"Eco-friendly materials, lightweight and stylish.",PKR 4574,3.8,Electronics Skincare,True,"['tech', 'home', 'wireless', 'fitness']",Color is not the same as shown | Poor battery life
+p168,Running ShoesX,"Perfect for daily use, available in multiple sizes.",PKR 5991,3.3,Toys > Kitchen,True,"['home', 'sports', 'eco', 'decor']",Color is not the same as shown | Color is not the same as shown | Great product!
+p169,Wireless EarbudsX,"Eco-friendly materials, lightweight and stylish.",PKR 3747,4.9,Toys > Wearable,True,"['wireless', 'fitness', 'style', 'bluetooth']",no comment
+P-0170,Gaming Mouse,Latest model with improved performance.,PKR 4778,3.5,Home Appliances > Skincare,True,"['decor', 'wireless']",no comment
+p171,Smart WatchSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 9009,3.7,Fashion Men Educational,True,"['bluetooth', 'eco', 'smart', 'sports']",Great product! | Highly recommend | Could be better
+172,BlenderX,"Perfect for daily use, available in multiple sizes.",PKR 8639,3.7,Sports > Kitchen,True,"['tech', 'sports', 'decor']",Color is not the same as shown | Fast delivery
+P-0173,Running ShoesX,High quality product with excellent durability.,PKR 9307,4.4,Home Appliances Outdoor,True,"['wireless', 'sports']",Great product! | Poor battery life
+P-0174,Toy CarX,Latest model with improved performance.,PKR 8549,4.4,Home Appliances > Fitness,True,"['tech', 'eco']",Fast delivery | Excellent performance
+175,Gaming MouseMax,"Perfect for daily use, available in multiple sizes.",PKR 1251,4.1,Sports Audio,True,"['smart', 'bluetooth']",Good quality | Poor battery life | Not worth the price
+p176,Gaming MouseMax,Provides comfort and performance at an affordable price.,PKR 7867,3.1,Fashion Women Outdoor,True,"['wireless', 'decor', 'tech', 'home']",Excellent performance | Excellent performance
+p177,Smart WatchPro,Latest model with improved performance.,PKR 2551,4.0,Toys Audio,True,"['decor', 'fitness', 'style']",Not worth the price
+P-0178,Fiction BookMax,Provides comfort and performance at an affordable price.,PKR 9204,4.1,Beauty Skincare,True,"['tech', 'eco', 'wireless']",Excellent performance | Color is not the same as shown
+p179,Running ShoesMax,Latest model with improved performance.,PKR 7422,4.3,Beauty,True,"['home', 'decor']",Color is not the same as shown | Highly recommend | Excellent performance
+180,Gaming MousePro,Provides comfort and performance at an affordable price.,PKR 5547,4.1,Toys,True,"['wireless', 'tech']",Not worth the price
+181,Yoga MatMax,Provides comfort and performance at an affordable price.,PKR 4903,3.0,Books,True,"['sports', 'bluetooth']",no comment
+P-0182,Smart WatchX,Provides comfort and performance at an affordable price.,PKR 5402,3.8,Home Appliances,True,"['style', 'bluetooth']",no comment
+p183,BlenderSeries 7,Latest model with improved performance.,PKR 5268,4.4,Sports > Gaming,True,"['style', 'bluetooth']",no comment
+p184,Yoga MatPro,Latest model with improved performance.,PKR 1041,3.6,Sports,True,"['eco', 'wireless', 'style']",no comment
+p185,BlenderSeries 7,High quality product with excellent durability.,PKR 5202,4.0,Fashion Women Audio,True,"['home', 'tech', 'sports', 'smart']",no comment
+P-0186,Face CreamX,Latest model with improved performance.,PKR 8532,4.0,Sports,True,"['tech', 'decor', 'wireless', 'sports']",Poor battery life
+187,Smart WatchMax,High quality product with excellent durability.,PKR 8458,4.1,Fashion Women Educational,True,"['fitness', 'smart', 'eco']",Good quality | Good quality | Poor battery life
+p188,Smart WatchSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 6314,4.1,Books,True,"['eco', 'home', 'bluetooth']",no comment
+p189,BlenderMax,"Perfect for daily use, available in multiple sizes.",PKR 8988,4.7,Sports > Kitchen,True,"['sports', 'fitness', 'eco', 'bluetooth']",no comment
+P-0190,Face CreamMax,Provides comfort and performance at an affordable price.,PKR 5516,4.3,Fashion Women Fitness,True,"['decor', 'eco']",Poor battery life | Could be better
+p191,BlenderElite,High quality product with excellent durability.,PKR 3638,3.9,Home Appliances Fitness,True,"['sports', 'fitness', 'wireless', 'decor']",Highly recommend | Poor battery life
+p192,Toy CarPro,"Eco-friendly materials, lightweight and stylish.",PKR 1792,4.0,Toys Educational,True,"['style', 'fitness']",Fast delivery | Color is not the same as shown
+P-0193,Running ShoesElite,"Eco-friendly materials, lightweight and stylish.",PKR 5677,3.6,Fashion Men,True,"['smart', 'decor', 'eco']",Poor battery life | Color is not the same as shown
+P-0194,LED LampPro,Provides comfort and performance at an affordable price.,PKR 7090,4.0,Fashion Men > Novels,True,"['style', 'bluetooth']",no comment
+195,Toy Car,Latest model with improved performance.,PKR 3662,4.8,Beauty,True,"['sports', 'bluetooth', 'tech', 'home']",Excellent performance | Very comfortable
+P-0196,BlenderElite,"Perfect for daily use, available in multiple sizes.",PKR 1960,3.3,Books Novels,True,"['decor', 'tech', 'smart', 'style']",Fast delivery | Color is not the same as shown | Fast delivery
+P-0197,Fiction BookElite,"Eco-friendly materials, lightweight and stylish.",PKR 2471,3.4,Fashion Women,True,"['wireless', 'smart', 'eco', 'fitness']",Great product! | Good quality
+198,Smart WatchPro,"Eco-friendly materials, lightweight and stylish.",PKR 4169,4.6,Fashion Women,True,"['home', 'sports', 'decor']",no comment
+199,Running ShoesMax,"Perfect for daily use, available in multiple sizes.",PKR 7028,4.5,Home Appliances > Audio,True,"['home', 'style', 'eco', 'bluetooth']",Excellent performance | Excellent performance
+p200,Smart WatchMax,High quality product with excellent durability.,PKR 2821,3.1,Fashion Men Kitchen,True,"['style', 'decor']",Not worth the price | Excellent performance
+P-0201,Toy CarPro,Latest model with improved performance.,PKR 3747,3.8,Beauty Footwear,True,"['smart', 'tech', 'decor', 'eco']",Not worth the price
+P-0202,Yoga MatMax,Latest model with improved performance.,PKR 7220,3.1,Fashion Men > Fitness,True,"['home', 'bluetooth', 'decor', 'sports']",Highly recommend
+P-0203,BlenderSeries 7,High quality product with excellent durability.,PKR 3934,4.3,Books > Kitchen,True,"['smart', 'wireless', 'sports']",Very comfortable | Could be better
+204,Smart WatchSeries 7,Latest model with improved performance.,PKR 7491,3.1,Fashion Women Outdoor,True,"['style', 'decor', 'fitness', 'sports']",Color is not the same as shown | Fast delivery | Highly recommend
+205,Face CreamX,High quality product with excellent durability.,PKR 3620,3.1,Fashion Women,True,"['fitness', 'sports', 'eco', 'smart']",Not worth the price | Not worth the price | Fast delivery
+206,BlenderMax,High quality product with excellent durability.,PKR 4792,4.8,Home Appliances Fitness,True,"['sports', 'tech']",Not worth the price | Great product! | Very comfortable
+207,Toy Car,Latest model with improved performance.,PKR 4284,4.1,Fashion Men Audio,True,"['smart', 'wireless']",Good quality | Poor battery life
+p208,Smart Watch,"Perfect for daily use, available in multiple sizes.",PKR 1795,3.2,Fashion Women > Gaming,True,"['home', 'bluetooth', 'eco', 'sports']",no comment
+209,Yoga MatElite,"Eco-friendly materials, lightweight and stylish.",PKR 4203,4.6,Home Appliances,True,"['sports', 'style']",Excellent performance
+210,Toy Car,High quality product with excellent durability.,PKR 8756,4.9,Home Appliances > Fitness,True,"['home', 'wireless', 'bluetooth']",no comment
+P-0211,Face CreamX,"Perfect for daily use, available in multiple sizes.",PKR 3540,4.8,Sports > Gaming,True,"['sports', 'bluetooth']",Poor battery life
+P-0212,Toy CarElite,"Eco-friendly materials, lightweight and stylish.",PKR 9666,3.0,Fashion Men,True,"['decor', 'wireless']",Very comfortable | Not worth the price | Could be better
+P-0213,Running ShoesSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 1979,4.3,Beauty > Novels,True,"['bluetooth', 'home', 'eco', 'decor']",Not worth the price | Highly recommend | Poor battery life
+p214,Smart WatchSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 8601,4.8,Fashion Women > Kitchen,True,"['bluetooth', 'decor']",no comment
+p215,Gaming MouseX,High quality product with excellent durability.,PKR 3538,4.9,Home Appliances Fitness,True,"['home', 'wireless']",Highly recommend
+P-0216,Gaming MouseElite,Provides comfort and performance at an affordable price.,PKR 8972,4.2,Fashion Men,True,"['decor', 'sports']",Highly recommend | Highly recommend | Excellent performance
+217,Wireless EarbudsPro,"Eco-friendly materials, lightweight and stylish.",PKR 5199,4.5,Electronics Wearable,True,"['style', 'fitness', 'decor']",Great product! | Poor battery life | Good quality
+218,Yoga MatX,Latest model with improved performance.,PKR 2907,4.0,Home Appliances > Gaming,True,"['sports', 'bluetooth']",no comment
+219,BlenderSeries 7,Provides comfort and performance at an affordable price.,PKR 6959,3.3,Home Appliances > Gaming,True,"['bluetooth', 'wireless']",Fast delivery | Could be better
+p220,Fiction Book,Latest model with improved performance.,PKR 4376,3.8,Fashion Women Skincare,True,"['home', 'style', 'bluetooth', 'eco']",Very comfortable | Great product! | Not worth the price
+P-0221,Fiction BookMax,"Eco-friendly materials, lightweight and stylish.",PKR 3566,3.6,Toys,True,"['home', 'sports', 'eco']",Fast delivery | Fast delivery | Poor battery life
+222,Toy CarMax,High quality product with excellent durability.,PKR 8510,3.0,Electronics,True,"['wireless', 'eco', 'bluetooth']",Highly recommend | Highly recommend
+223,LED LampSeries 7,"Perfect for daily use, available in multiple sizes.",PKR 9308,3.4,Fashion Women Skincare,True,"['home', 'fitness', 'wireless']",Very comfortable
+p224,Face CreamElite,Provides comfort and performance at an affordable price.,PKR 5370,4.1,Home Appliances Kitchen,True,"['decor', 'eco', 'sports']",Highly recommend
+p225,Fiction BookMax,High quality product with excellent durability.,PKR 8617,4.8,Fashion Women,True,"['wireless', 'home', 'style']",no comment
+P-0226,Smart Watch,"Eco-friendly materials, lightweight and stylish.",PKR 5886,4.9,Toys,True,"['decor', 'eco', 'home', 'style']",Fast delivery | Highly recommend | Good quality
+P-0227,Running ShoesX,"Perfect for daily use, available in multiple sizes.",PKR 7562,4.8,Electronics Audio,True,"['decor', 'wireless']",Not worth the price
+P-0228,BlenderX,Latest model with improved performance.,PKR 4012,5.0,Electronics > Kitchen,True,"['eco', 'home', 'style']",no comment
+P-0229,Yoga MatPro,High quality product with excellent durability.,PKR 2753,3.9,Beauty,True,"['home', 'smart', 'wireless', 'eco']",Color is not the same as shown | Good quality
+230,Toy CarSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 5651,3.2,Books,True,"['tech', 'sports']",Very comfortable
+231,Running ShoesMax,Provides comfort and performance at an affordable price.,PKR 3158,3.7,Home Appliances > Footwear,True,"['style', 'fitness']",Highly recommend
+232,Wireless EarbudsPro,"Perfect for daily use, available in multiple sizes.",PKR 5431,4.8,Home Appliances Audio,True,"['sports', 'smart', 'decor', 'eco']",Great product! | Color is not the same as shown
+P-0233,Toy CarX,Provides comfort and performance at an affordable price.,PKR 7028,3.6,Fashion Women > Audio,True,"['bluetooth', 'home', 'wireless']",Poor battery life | Color is not the same as shown
+P-0234,Fiction Book,Provides comfort and performance at an affordable price.,PKR 1530,4.6,Home Appliances > Educational,True,"['style', 'bluetooth', 'decor', 'eco']",no comment
+p235,Toy CarPro,Latest model with improved performance.,PKR 1400,4.3,Fashion Men Wearable,True,"['home', 'sports', 'bluetooth', 'eco']",Highly recommend | Good quality
+P-0236,Toy CarMax,"Perfect for daily use, available in multiple sizes.",PKR 3052,4.1,Home Appliances > Skincare,True,"['fitness', 'decor', 'eco', 'wireless']",no comment
+237,Wireless Earbuds,Latest model with improved performance.,PKR 3582,4.7,Home Appliances > Footwear,True,"['tech', 'eco', 'home', 'sports']",Color is not the same as shown
+238,Fiction BookPro,Latest model with improved performance.,PKR 3568,3.2,Beauty,True,"['wireless', 'smart']",Great product! | Great product!
+239,Gaming MousePro,"Perfect for daily use, available in multiple sizes.",PKR 2009,3.3,Fashion Women Novels,True,"['sports', 'eco', 'decor', 'wireless']",no comment
+240,Smart Watch,"Perfect for daily use, available in multiple sizes.",PKR 5031,3.1,Fashion Women > Educational,True,"['eco', 'tech', 'fitness']",Great product! | Good quality | Could be better
+p241,LED LampSeries 7,"Eco-friendly materials, lightweight and stylish.",PKR 5555,4.2,Fashion Women,True,"['smart', 'wireless']",no comment
+P-0242,Running Shoes,"Eco-friendly materials, lightweight and stylish.",PKR 9971,4.5,Sports,True,"['eco', 'style', 'fitness']",no comment
+P-0243,Gaming MouseElite,Provides comfort and performance at an affordable price.,PKR 6102,3.6,Home Appliances Novels,True,"['bluetooth', 'fitness', 'eco']",Not worth the price
+244,LED LampElite,"Perfect for daily use, available in multiple sizes.",PKR 4896,3.3,Sports,True,"['decor', 'sports', 'home']",Color is not the same as shown | Great product! | Poor battery life
+245,LED LampSeries 7,Provides comfort and performance at an affordable price.,PKR 1100,5.0,Fashion Men > Skincare,True,"['smart', 'tech', 'home']",Poor battery life
+246,Toy Car,Latest model with improved performance.,PKR 1785,4.9,Toys > Outdoor,True,"['smart', 'sports']",no comment
+247,Face CreamPro,Latest model with improved performance.,PKR 5695,3.8,Beauty,True,"['wireless', 'bluetooth', 'home']",Good quality | Poor battery life
+p248,Fiction BookElite,High quality product with excellent durability.,PKR 4162,4.9,Fashion Women,True,"['sports', 'wireless', 'home', 'decor']",Fast delivery
+249,Fiction BookElite,Latest model with improved performance.,PKR 9698,4.6,Sports > Audio,True,"['tech', 'sports']",Fast delivery | Good quality | Excellent performance
+p250,Face CreamMax,Latest model with improved performance.,PKR 8738,4.8,Sports > Educational,True,"['home', 'decor', 'fitness']",no comment

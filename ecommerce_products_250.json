@@ -1,0 +1,5329 @@
+[
+  {
+    "id": "P-0001",
+    "name": "BlenderSeries 7",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.8551",
+    "rating": 4.1,
+    "category": "Fashion-Women-Fitness",
+    "in_stock": "Yes",
+    "tags": [
+      "smart",
+      "style",
+      "tech",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Fast delivery",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Wireless EarbudsElite",
+    "description": "Latest model with improved performance.",
+    "price": "5028",
+    "rating": "4.0/5",
+    "category": "fashion-men",
+    "in_stock": false,
+    "tags": [
+      "smart",
+      "fitness",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Gaming MousePro",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.4947",
+    "rating": 3.8,
+    "category": "Books-Footwear",
+    "in_stock": true,
+    "tags": "home, bluetooth, sports",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Good quality",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Fast delivery",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "name": "Smart WatchElite",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "2956 PKR",
+    "rating": "4.0",
+    "category": "sports",
+    "in_stock": "No",
+    "tags": [
+      "decor",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Gaming MouseSeries 7",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.7546",
+    "rating": "3.0",
+    "category": "Electronics > Gaming",
+    "in_stock": "Yes",
+    "tags": "decor, fitness",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Very comfortable",
+        "stars": 5
+      },
+      {
+        "user": "Maryam",
+        "comment": "Not worth the price",
+        "stars": 4
+      },
+      {
+        "user": "Ali",
+        "comment": "Excellent performance",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "name": "Smart WatchSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.9747",
+    "rating": 4.5,
+    "category": "Books > Kitchen",
+    "in_stock": "FALSE",
+    "tags": "style, bluetooth, eco, tech",
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Could be better",
+        "stars": 4
+      },
+      {
+        "user": "Fatima",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p7",
+    "name": "Smart Watch",
+    "description": "High quality product with excellent durability.",
+    "price": "4703",
+    "rating": "4.4/5",
+    "category": "electronics",
+    "in_stock": "TRUE",
+    "tags": "sports, fitness, style",
+    "reviews": []
+  },
+  {
+    "id": 8,
+    "name": "Toy CarX",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.6317",
+    "rating": "3.2",
+    "category": "electronics",
+    "in_stock": false,
+    "tags": "home, wireless, tech, eco",
+    "reviews": []
+  },
+  {
+    "id": 9,
+    "name": "Wireless EarbudsSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.9942",
+    "rating": "4.6/5",
+    "category": "Fashion-Women-Skincare",
+    "in_stock": true,
+    "tags": [
+      "decor",
+      "style",
+      "bluetooth",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Omar",
+        "comment": "Highly recommend",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0010",
+    "name": "LED LampX",
+    "description": "High quality product with excellent durability.",
+    "price": "5940 PKR",
+    "rating": "3.0/5",
+    "category": "electronics",
+    "in_stock": false,
+    "tags": [
+      "fitness",
+      "home",
+      "sports",
+      "bluetooth"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0011",
+    "name": "Running Shoes",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "9169",
+    "rating": "4.0/5",
+    "category": "Fashion-Men-Outdoor",
+    "in_stock": "Yes",
+    "tags": [
+      "decor",
+      "style",
+      "tech"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Zain",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "name": "Smart WatchPro",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.5833",
+    "rating": "4.1/5",
+    "category": "Fashion-Men > Novels",
+    "in_stock": "No",
+    "tags": [
+      "style",
+      "home",
+      "sports",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Good quality",
+        "stars": 4
+      },
+      {
+        "user": "Fatima",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "LED LampPro",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "7005 PKR",
+    "rating": "3.8/5",
+    "category": "Fashion-Women-Outdoor",
+    "in_stock": "No",
+    "tags": [
+      "style",
+      "smart",
+      "fitness",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0014",
+    "name": "Gaming MouseMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.6831",
+    "rating": "3.3/5",
+    "category": "Electronics-Fitness",
+    "in_stock": "FALSE",
+    "tags": "style, smart, decor, sports",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Excellent performance",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Great product!",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Smart WatchMax",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "3098",
+    "rating": "3.6",
+    "category": "books",
+    "in_stock": true,
+    "tags": [
+      "bluetooth",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Good quality",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Yoga MatSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "9444 PKR",
+    "rating": "3.8/5",
+    "category": "fashion-women",
+    "in_stock": "FALSE",
+    "tags": "wireless, sports",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Usman",
+        "comment": "Fast delivery",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p17",
+    "name": "Yoga MatElite",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "7580 PKR",
+    "rating": "4.4",
+    "category": "sports",
+    "in_stock": "TRUE",
+    "tags": [
+      "home",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Good quality",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p18",
+    "name": "Toy Car",
+    "description": "High quality product with excellent durability.",
+    "price": "1714 PKR",
+    "rating": "4.7/5",
+    "category": "Fashion-Men-Kitchen",
+    "in_stock": "No",
+    "tags": "smart, tech",
+    "reviews": []
+  },
+  {
+    "id": "P-0019",
+    "name": "Fiction BookMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "4331 PKR",
+    "rating": "3.0/5",
+    "category": "Fashion-Men > Wearable",
+    "in_stock": "Yes",
+    "tags": "bluetooth, fitness, decor",
+    "reviews": []
+  },
+  {
+    "id": "p20",
+    "name": "Wireless EarbudsSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "8506",
+    "rating": 3.4,
+    "category": "Beauty > Wearable",
+    "in_stock": "No",
+    "tags": [
+      "bluetooth",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Very comfortable",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Face CreamPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.2183",
+    "rating": 4.7,
+    "category": "Toys-Novels",
+    "in_stock": "No",
+    "tags": "bluetooth, style, wireless, sports",
+    "reviews": []
+  },
+  {
+    "id": "p22",
+    "name": "Gaming MousePro",
+    "description": "Latest model with improved performance.",
+    "price": "5754 PKR",
+    "rating": 4.5,
+    "category": "toys",
+    "in_stock": true,
+    "tags": "tech, style, bluetooth, decor",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Could be better",
+        "stars": 5
+      },
+      {
+        "user": "Zain",
+        "comment": "Not worth the price",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Blender",
+    "description": "Latest model with improved performance.",
+    "price": "5011",
+    "rating": "3.2",
+    "category": "books",
+    "in_stock": false,
+    "tags": "tech, eco",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Poor battery life",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p24",
+    "name": "Face CreamSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.4726",
+    "rating": "3.1",
+    "category": "Sports-Gaming",
+    "in_stock": "Yes",
+    "tags": "tech, fitness, decor",
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0025",
+    "name": "Running ShoesMax",
+    "description": "High quality product with excellent durability.",
+    "price": "3300",
+    "rating": "3.1",
+    "category": "electronics",
+    "in_stock": "No",
+    "tags": "wireless, style, decor",
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Highly recommend",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Smart WatchSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "5375 PKR",
+    "rating": 3.2,
+    "category": "toys",
+    "in_stock": true,
+    "tags": "fitness, eco, sports",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Excellent performance",
+        "stars": 4
+      },
+      {
+        "user": "Sara",
+        "comment": "Good quality",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0027",
+    "name": "Yoga Mat",
+    "description": "Latest model with improved performance.",
+    "price": "1707 PKR",
+    "rating": "4.7",
+    "category": "Toys-Fitness",
+    "in_stock": "FALSE",
+    "tags": [
+      "bluetooth",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Zain",
+        "comment": "Not worth the price",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p28",
+    "name": "Fiction BookX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.5078",
+    "rating": 4.5,
+    "category": "Sports-Gaming",
+    "in_stock": false,
+    "tags": [
+      "fitness",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Very comfortable",
+        "stars": 5
+      },
+      {
+        "user": "Zain",
+        "comment": "Fast delivery",
+        "stars": 3
+      },
+      {
+        "user": "Zain",
+        "comment": "Great product!",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0029",
+    "name": "Toy CarSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "1532",
+    "rating": "4.2/5",
+    "category": "Fashion-Women-Wearable",
+    "in_stock": "TRUE",
+    "tags": [
+      "tech",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Good quality",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Highly recommend",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "LED LampPro",
+    "description": "Latest model with improved performance.",
+    "price": "1730 PKR",
+    "rating": "4.5/5",
+    "category": "electronics",
+    "in_stock": "FALSE",
+    "tags": [
+      "decor",
+      "bluetooth",
+      "sports",
+      "tech"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Ali",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Highly recommend",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Wireless EarbudsSeries 7",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.2323",
+    "rating": "3.4",
+    "category": "Beauty-Footwear",
+    "in_stock": "TRUE",
+    "tags": [
+      "smart",
+      "fitness",
+      "tech"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0032",
+    "name": "Face CreamMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.6313",
+    "rating": "4.6/5",
+    "category": "Toys-Gaming",
+    "in_stock": false,
+    "tags": "eco, smart, decor, wireless",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Omar",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p33",
+    "name": "Running ShoesSeries 7",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "9730",
+    "rating": "4.5/5",
+    "category": "Fashion-Men-Educational",
+    "in_stock": true,
+    "tags": "home, decor, bluetooth",
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Not worth the price",
+        "stars": 4
+      },
+      {
+        "user": "Zain",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0034",
+    "name": "Face CreamPro",
+    "description": "Latest model with improved performance.",
+    "price": "8070",
+    "rating": 4.7,
+    "category": "Beauty-Outdoor",
+    "in_stock": "Yes",
+    "tags": [
+      "eco",
+      "tech",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Excellent performance",
+        "stars": 5
+      },
+      {
+        "user": "Usman",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0035",
+    "name": "Fiction Book",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "8809",
+    "rating": "5.0/5",
+    "category": "Home Appliances-Skincare",
+    "in_stock": "Yes",
+    "tags": [
+      "tech",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Not worth the price",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p36",
+    "name": "Yoga Mat",
+    "description": "Latest model with improved performance.",
+    "price": "5000",
+    "rating": "3.2/5",
+    "category": "Fashion-Women-Gaming",
+    "in_stock": "Yes",
+    "tags": [
+      "tech",
+      "fitness",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Great product!",
+        "stars": 5
+      },
+      {
+        "user": "Ali",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Face CreamMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.2856",
+    "rating": "4.9/5",
+    "category": "Fashion-Men-Novels",
+    "in_stock": false,
+    "tags": "style, decor, tech, eco",
+    "reviews": []
+  },
+  {
+    "id": "p38",
+    "name": "Running ShoesMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "3617",
+    "rating": "4.5/5",
+    "category": "home appliances",
+    "in_stock": "TRUE",
+    "tags": "home, tech",
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Good quality",
+        "stars": 4
+      },
+      {
+        "user": "Zain",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Gaming MouseX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.7168",
+    "rating": "4.6/5",
+    "category": "Electronics > Outdoor",
+    "in_stock": false,
+    "tags": "tech, bluetooth",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Sara",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Not worth the price",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0040",
+    "name": "Toy CarSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "5802 PKR",
+    "rating": 4.0,
+    "category": "Fashion-Women-Skincare",
+    "in_stock": "Yes",
+    "tags": "bluetooth, style, home",
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Not worth the price",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p41",
+    "name": "Face Cream",
+    "description": "High quality product with excellent durability.",
+    "price": "8710",
+    "rating": "4.5/5",
+    "category": "Books-Gaming",
+    "in_stock": true,
+    "tags": [
+      "smart",
+      "decor"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 42,
+    "name": "Wireless EarbudsSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "2045 PKR",
+    "rating": 4.1,
+    "category": "Books-Footwear",
+    "in_stock": true,
+    "tags": [
+      "sports",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Poor battery life",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Toy Car",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "2777 PKR",
+    "rating": 3.5,
+    "category": "Fashion-Women-Kitchen",
+    "in_stock": "TRUE",
+    "tags": "eco, smart, tech, fitness",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0044",
+    "name": "Toy Car",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "8541",
+    "rating": "3.1/5",
+    "category": "Electronics > Wearable",
+    "in_stock": "TRUE",
+    "tags": "fitness, eco, bluetooth",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Great product!",
+        "stars": 5
+      },
+      {
+        "user": "Sara",
+        "comment": "Very comfortable",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0045",
+    "name": "Yoga MatSeries 7",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "1702 PKR",
+    "rating": 4.1,
+    "category": "Toys-Novels",
+    "in_stock": "TRUE",
+    "tags": "fitness, eco, wireless, smart",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Very comfortable",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Wireless Earbuds",
+    "description": "High quality product with excellent durability.",
+    "price": "1554",
+    "rating": "3.9",
+    "category": "Fashion-Women-Skincare",
+    "in_stock": true,
+    "tags": [
+      "sports",
+      "decor"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 47,
+    "name": "Face Cream",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "1086",
+    "rating": 4.7,
+    "category": "Books > Footwear",
+    "in_stock": false,
+    "tags": [
+      "sports",
+      "eco",
+      "smart"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 48,
+    "name": "LED LampSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.8031",
+    "rating": 3.9,
+    "category": "Toys > Wearable",
+    "in_stock": "Yes",
+    "tags": [
+      "eco",
+      "tech",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p49",
+    "name": "Gaming MouseMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "2328 PKR",
+    "rating": "3.0/5",
+    "category": "Fashion-Men-Outdoor",
+    "in_stock": "No",
+    "tags": [
+      "home",
+      "style",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Poor battery life",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0050",
+    "name": "Wireless Earbuds",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "3669 PKR",
+    "rating": 3.2,
+    "category": "Electronics > Gaming",
+    "in_stock": "No",
+    "tags": "wireless, fitness, eco",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Very comfortable",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Yoga Mat",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.8043",
+    "rating": "3.4",
+    "category": "Home Appliances > Footwear",
+    "in_stock": true,
+    "tags": [
+      "decor",
+      "wireless",
+      "sports",
+      "smart"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p52",
+    "name": "BlenderMax",
+    "description": "Latest model with improved performance.",
+    "price": "6595 PKR",
+    "rating": "4.5",
+    "category": "books",
+    "in_stock": "FALSE",
+    "tags": [
+      "home",
+      "style",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Not worth the price",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Maryam",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0053",
+    "name": "Face CreamMax",
+    "description": "Latest model with improved performance.",
+    "price": "6475",
+    "rating": "3.8/5",
+    "category": "Beauty-Fitness",
+    "in_stock": "TRUE",
+    "tags": [
+      "home",
+      "sports",
+      "smart",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p54",
+    "name": "Yoga MatSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "1251 PKR",
+    "rating": "3.2/5",
+    "category": "Electronics > Wearable",
+    "in_stock": "TRUE",
+    "tags": [
+      "wireless",
+      "smart",
+      "style",
+      "eco"
+    ],
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p55",
+    "name": "Toy CarX",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.1366",
+    "rating": "3.4",
+    "category": "electronics",
+    "in_stock": "No",
+    "tags": [
+      "bluetooth",
+      "eco",
+      "sports",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Very comfortable",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p56",
+    "name": "Wireless Earbuds",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "2109 PKR",
+    "rating": "3.5/5",
+    "category": "fashion-men",
+    "in_stock": false,
+    "tags": "smart, bluetooth, home, wireless",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Could be better",
+        "stars": 5
+      },
+      {
+        "user": "Omar",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p57",
+    "name": "Wireless EarbudsX",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.6476",
+    "rating": 4.7,
+    "category": "Books-Fitness",
+    "in_stock": true,
+    "tags": "eco, style, smart, bluetooth",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Fast delivery",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0058",
+    "name": "Toy Car",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.3805",
+    "rating": 3.7,
+    "category": "Books > Wearable",
+    "in_stock": "TRUE",
+    "tags": "smart, bluetooth, decor, eco",
+    "reviews": []
+  },
+  {
+    "id": "p59",
+    "name": "Fiction BookX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "7649",
+    "rating": "3.8/5",
+    "category": "sports",
+    "in_stock": "Yes",
+    "tags": "style, wireless",
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Omar",
+        "comment": "Not worth the price",
+        "stars": 3
+      },
+      {
+        "user": "Omar",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p60",
+    "name": "Gaming MouseX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.1808",
+    "rating": "4.1/5",
+    "category": "Books > Kitchen",
+    "in_stock": "No",
+    "tags": [
+      "decor",
+      "style"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Omar",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Running Shoes",
+    "description": "Latest model with improved performance.",
+    "price": "6572 PKR",
+    "rating": "3.7/5",
+    "category": "Beauty-Kitchen",
+    "in_stock": "No",
+    "tags": [
+      "style",
+      "sports",
+      "wireless",
+      "tech"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0062",
+    "name": "Wireless EarbudsX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "7783",
+    "rating": "3.4",
+    "category": "electronics",
+    "in_stock": "FALSE",
+    "tags": [
+      "sports",
+      "bluetooth",
+      "style"
+    ],
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Good quality",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "LED Lamp",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.4205",
+    "rating": 4.7,
+    "category": "home appliances",
+    "in_stock": false,
+    "tags": [
+      "style",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Sara",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Highly recommend",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0064",
+    "name": "Smart WatchX",
+    "description": "High quality product with excellent durability.",
+    "price": "6887",
+    "rating": 3.5,
+    "category": "books",
+    "in_stock": "FALSE",
+    "tags": "home, sports, decor",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Excellent performance",
+        "stars": 4
+      },
+      {
+        "user": "Omar",
+        "comment": "Not worth the price",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p65",
+    "name": "Fiction BookPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.5163",
+    "rating": "3.1",
+    "category": "Sports > Wearable",
+    "in_stock": "No",
+    "tags": [
+      "tech",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Excellent performance",
+        "stars": 5
+      },
+      {
+        "user": "Ali",
+        "comment": "Good quality",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Highly recommend",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0066",
+    "name": "Fiction Book",
+    "description": "Latest model with improved performance.",
+    "price": "6340",
+    "rating": "3.1/5",
+    "category": "Electronics-Educational",
+    "in_stock": "TRUE",
+    "tags": [
+      "eco",
+      "tech"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Could be better",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Noor",
+        "comment": "Good quality",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p67",
+    "name": "Toy CarSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "6614",
+    "rating": 4.2,
+    "category": "Beauty-Outdoor",
+    "in_stock": "TRUE",
+    "tags": "fitness, decor",
+    "reviews": []
+  },
+  {
+    "id": "p68",
+    "name": "Toy CarSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "1051 PKR",
+    "rating": "4.2",
+    "category": "Sports-Skincare",
+    "in_stock": "TRUE",
+    "tags": "eco, smart, tech",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Ali",
+        "comment": "Good quality",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0069",
+    "name": "BlenderX",
+    "description": "Latest model with improved performance.",
+    "price": "4072",
+    "rating": 4.4,
+    "category": "Toys > Footwear",
+    "in_stock": true,
+    "tags": [
+      "fitness",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Noor",
+        "comment": "Poor battery life",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Very comfortable",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0070",
+    "name": "Fiction BookSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "7016",
+    "rating": 3.4,
+    "category": "fashion-men",
+    "in_stock": "TRUE",
+    "tags": "home, eco",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Not worth the price",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Gaming MouseSeries 7",
+    "description": "Latest model with improved performance.",
+    "price": "3186",
+    "rating": "3.3/5",
+    "category": "Beauty-Fitness",
+    "in_stock": true,
+    "tags": "eco, smart, tech",
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Poor battery life",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Noor",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Yoga MatX",
+    "description": "High quality product with excellent durability.",
+    "price": "2588",
+    "rating": "3.7/5",
+    "category": "electronics",
+    "in_stock": "TRUE",
+    "tags": "bluetooth, decor, eco",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Highly recommend",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p73",
+    "name": "Face CreamSeries 7",
+    "description": "Latest model with improved performance.",
+    "price": "1170",
+    "rating": "4.0/5",
+    "category": "books",
+    "in_stock": true,
+    "tags": "bluetooth, fitness, wireless, style",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0074",
+    "name": "Wireless EarbudsSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.5450",
+    "rating": "4.7",
+    "category": "Fashion-Women > Novels",
+    "in_stock": true,
+    "tags": "wireless, eco, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": "p75",
+    "name": "Toy Car",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.5661",
+    "rating": 3.5,
+    "category": "Home Appliances > Audio",
+    "in_stock": "FALSE",
+    "tags": [
+      "home",
+      "wireless",
+      "tech"
+    ],
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Smart WatchMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.8637",
+    "rating": 3.0,
+    "category": "Sports > Fitness",
+    "in_stock": "FALSE",
+    "tags": [
+      "tech",
+      "eco",
+      "fitness",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Highly recommend",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Face CreamMax",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.9705",
+    "rating": "4.8/5",
+    "category": "Home Appliances > Fitness",
+    "in_stock": true,
+    "tags": "home, style",
+    "reviews": []
+  },
+  {
+    "id": "p78",
+    "name": "LED LampMax",
+    "description": "High quality product with excellent durability.",
+    "price": "6139",
+    "rating": "4.3/5",
+    "category": "electronics",
+    "in_stock": true,
+    "tags": "wireless, style, bluetooth",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Very comfortable",
+        "stars": 4
+      },
+      {
+        "user": "Zain",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Fiction Book",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "7181 PKR",
+    "rating": "4.7",
+    "category": "Beauty > Fitness",
+    "in_stock": false,
+    "tags": "tech, home",
+    "reviews": []
+  },
+  {
+    "id": 80,
+    "name": "Yoga MatX",
+    "description": "High quality product with excellent durability.",
+    "price": "7159",
+    "rating": 3.4,
+    "category": "Electronics > Educational",
+    "in_stock": "TRUE",
+    "tags": [
+      "style",
+      "bluetooth",
+      "home",
+      "fitness"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 81,
+    "name": "LED LampElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "4127",
+    "rating": "3.6",
+    "category": "Beauty > Footwear",
+    "in_stock": false,
+    "tags": [
+      "smart",
+      "decor"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 82,
+    "name": "Running ShoesPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "8606",
+    "rating": "3.2/5",
+    "category": "Books > Footwear",
+    "in_stock": true,
+    "tags": "home, wireless, fitness",
+    "reviews": []
+  },
+  {
+    "id": 83,
+    "name": "BlenderElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "6462 PKR",
+    "rating": 4.4,
+    "category": "Electronics-Gaming",
+    "in_stock": "FALSE",
+    "tags": [
+      "sports",
+      "tech"
+    ],
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      },
+      {
+        "user": "Sara",
+        "comment": "Very comfortable",
+        "stars": 4
+      },
+      {
+        "user": "Zain",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Face Cream",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "8206",
+    "rating": 3.9,
+    "category": "fashion-women",
+    "in_stock": false,
+    "tags": [
+      "sports",
+      "wireless",
+      "fitness"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p85",
+    "name": "Running ShoesX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "2581 PKR",
+    "rating": "4.7/5",
+    "category": "Beauty > Wearable",
+    "in_stock": false,
+    "tags": "eco, tech, bluetooth",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Yoga MatSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "4517",
+    "rating": "3.7",
+    "category": "Home Appliances-Audio",
+    "in_stock": "Yes",
+    "tags": "fitness, decor",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Highly recommend",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0087",
+    "name": "LED Lamp",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "5146",
+    "rating": 4.4,
+    "category": "Home Appliances > Audio",
+    "in_stock": "No",
+    "tags": "fitness, wireless",
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Not worth the price",
+        "stars": 4
+      },
+      {
+        "user": "Omar",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Usman",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0088",
+    "name": "Running Shoes",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "2333",
+    "rating": "3.4",
+    "category": "Home Appliances-Outdoor",
+    "in_stock": true,
+    "tags": [
+      "style",
+      "fitness",
+      "decor"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p89",
+    "name": "BlenderX",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.2783",
+    "rating": "3.6",
+    "category": "fashion-men",
+    "in_stock": "TRUE",
+    "tags": "wireless, eco, smart",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Highly recommend",
+        "stars": 3
+      },
+      {
+        "user": "Maryam",
+        "comment": "Poor battery life",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Fast delivery",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p90",
+    "name": "Running Shoes",
+    "description": "Latest model with improved performance.",
+    "price": "6978 PKR",
+    "rating": 3.3,
+    "category": "fashion-men",
+    "in_stock": "No",
+    "tags": [
+      "bluetooth",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Fast delivery",
+        "stars": 3
+      },
+      {
+        "user": "Zain",
+        "comment": "Highly recommend",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0091",
+    "name": "Smart WatchSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "3129",
+    "rating": "3.2/5",
+    "category": "Toys > Skincare",
+    "in_stock": "Yes",
+    "tags": [
+      "style",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p92",
+    "name": "BlenderMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "3919 PKR",
+    "rating": "4.5",
+    "category": "Sports > Outdoor",
+    "in_stock": "No",
+    "tags": "bluetooth, eco",
+    "reviews": []
+  },
+  {
+    "id": 93,
+    "name": "Running Shoes",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.4294",
+    "rating": "4.6/5",
+    "category": "Sports > Novels",
+    "in_stock": false,
+    "tags": [
+      "bluetooth",
+      "wireless",
+      "home",
+      "tech"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 5
+      },
+      {
+        "user": "Ali",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "LED LampSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "7002",
+    "rating": 4.5,
+    "category": "Fashion-Women-Novels",
+    "in_stock": "FALSE",
+    "tags": [
+      "tech",
+      "style",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Not worth the price",
+        "stars": 4
+      },
+      {
+        "user": "Omar",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Ali",
+        "comment": "Excellent performance",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0095",
+    "name": "BlenderElite",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.5201",
+    "rating": 3.8,
+    "category": "Sports-Footwear",
+    "in_stock": "Yes",
+    "tags": "home, eco",
+    "reviews": []
+  },
+  {
+    "id": "p96",
+    "name": "Wireless Earbuds",
+    "description": "Latest model with improved performance.",
+    "price": "8343",
+    "rating": "4.4/5",
+    "category": "fashion-men",
+    "in_stock": false,
+    "tags": [
+      "style",
+      "decor",
+      "tech"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p97",
+    "name": "Smart WatchPro",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "3831 PKR",
+    "rating": 4.2,
+    "category": "Toys-Outdoor",
+    "in_stock": false,
+    "tags": [
+      "wireless",
+      "bluetooth",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Excellent performance",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p98",
+    "name": "Gaming MouseSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "2370 PKR",
+    "rating": "4.7",
+    "category": "electronics",
+    "in_stock": "No",
+    "tags": "wireless, home",
+    "reviews": []
+  },
+  {
+    "id": "p99",
+    "name": "Fiction Book",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.7790",
+    "rating": "4.8",
+    "category": "Fashion-Men-Audio",
+    "in_stock": "TRUE",
+    "tags": "tech, sports, style",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Good quality",
+        "stars": 5
+      },
+      {
+        "user": "Noor",
+        "comment": "Highly recommend",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p100",
+    "name": "Yoga MatX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "3926",
+    "rating": 3.5,
+    "category": "toys",
+    "in_stock": true,
+    "tags": [
+      "fitness",
+      "wireless",
+      "style"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Fast delivery",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Running Shoes",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.2061",
+    "rating": "3.7",
+    "category": "Sports-Novels",
+    "in_stock": "FALSE",
+    "tags": [
+      "style",
+      "decor",
+      "wireless"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 102,
+    "name": "Running ShoesSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "5605",
+    "rating": 3.7,
+    "category": "Fashion-Men-Educational",
+    "in_stock": false,
+    "tags": [
+      "smart",
+      "sports",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Gaming MouseElite",
+    "description": "Latest model with improved performance.",
+    "price": "5253",
+    "rating": "3.9",
+    "category": "Fashion-Women > Wearable",
+    "in_stock": "FALSE",
+    "tags": "sports, smart, eco",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p104",
+    "name": "Toy CarMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "7113",
+    "rating": "3.4/5",
+    "category": "toys",
+    "in_stock": "Yes",
+    "tags": "smart, wireless, fitness",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Noor",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p105",
+    "name": "Gaming MouseSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "5961",
+    "rating": "3.7/5",
+    "category": "Fashion-Men-Skincare",
+    "in_stock": "Yes",
+    "tags": "bluetooth, sports",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Not worth the price",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Gaming Mouse",
+    "description": "Latest model with improved performance.",
+    "price": "4616",
+    "rating": "4.4/5",
+    "category": "fashion-men",
+    "in_stock": "FALSE",
+    "tags": "sports, wireless, smart, tech",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Ali",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0107",
+    "name": "Toy CarPro",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.9464",
+    "rating": "3.9",
+    "category": "Sports > Novels",
+    "in_stock": true,
+    "tags": [
+      "smart",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Fast delivery",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p108",
+    "name": "Gaming MouseSeries 7",
+    "description": "Latest model with improved performance.",
+    "price": "6187",
+    "rating": 4.8,
+    "category": "Fashion-Men > Gaming",
+    "in_stock": "Yes",
+    "tags": "wireless, home",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      },
+      {
+        "user": "Noor",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0109",
+    "name": "Yoga MatPro",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "8391 PKR",
+    "rating": 3.9,
+    "category": "books",
+    "in_stock": true,
+    "tags": "decor, bluetooth",
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Smart WatchSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "5484",
+    "rating": "4.0",
+    "category": "Fashion-Women > Fitness",
+    "in_stock": "No",
+    "tags": [
+      "smart",
+      "bluetooth",
+      "fitness",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Great product!",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0111",
+    "name": "Fiction BookSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.1135",
+    "rating": "3.4",
+    "category": "toys",
+    "in_stock": "FALSE",
+    "tags": "eco, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": "P-0112",
+    "name": "Wireless EarbudsX",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.6553",
+    "rating": 3.1,
+    "category": "sports",
+    "in_stock": "No",
+    "tags": [
+      "home",
+      "sports"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p113",
+    "name": "Toy CarPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "4875",
+    "rating": "5.0",
+    "category": "Home Appliances-Skincare",
+    "in_stock": "FALSE",
+    "tags": "bluetooth, smart, style",
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p114",
+    "name": "Blender",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.6453",
+    "rating": "4.5/5",
+    "category": "fashion-women",
+    "in_stock": true,
+    "tags": "decor, tech, home",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Very comfortable",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Not worth the price",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Gaming MousePro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "1396 PKR",
+    "rating": "3.7/5",
+    "category": "Home Appliances-Skincare",
+    "in_stock": true,
+    "tags": [
+      "fitness",
+      "decor",
+      "sports",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Excellent performance",
+        "stars": 3
+      },
+      {
+        "user": "Noor",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Omar",
+        "comment": "Poor battery life",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p116",
+    "name": "Toy CarX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "6313 PKR",
+    "rating": "3.7",
+    "category": "books",
+    "in_stock": "Yes",
+    "tags": "sports, eco, smart",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Highly recommend",
+        "stars": 4
+      },
+      {
+        "user": "Sara",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Yoga MatElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "8921 PKR",
+    "rating": "3.7/5",
+    "category": "books",
+    "in_stock": "FALSE",
+    "tags": "bluetooth, home, sports",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Poor battery life",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Very comfortable",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0118",
+    "name": "Smart WatchElite",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "1019 PKR",
+    "rating": "4.7/5",
+    "category": "Fashion-Men-Footwear",
+    "in_stock": "FALSE",
+    "tags": [
+      "decor",
+      "tech",
+      "eco",
+      "wireless"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0119",
+    "name": "Smart WatchMax",
+    "description": "Latest model with improved performance.",
+    "price": "8409 PKR",
+    "rating": "4.8",
+    "category": "beauty",
+    "in_stock": false,
+    "tags": "bluetooth, decor, fitness",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Noor",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Sara",
+        "comment": "Poor battery life",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "name": "BlenderX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "1455",
+    "rating": 4.7,
+    "category": "Home Appliances > Footwear",
+    "in_stock": "No",
+    "tags": [
+      "tech",
+      "bluetooth",
+      "eco"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p121",
+    "name": "Running Shoes",
+    "description": "Latest model with improved performance.",
+    "price": "2288",
+    "rating": "4.4",
+    "category": "fashion-men",
+    "in_stock": "No",
+    "tags": "style, bluetooth, wireless, sports",
+    "reviews": []
+  },
+  {
+    "id": 122,
+    "name": "LED LampMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.7966",
+    "rating": 4.1,
+    "category": "Fashion-Women > Outdoor",
+    "in_stock": true,
+    "tags": "smart, wireless",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Sara",
+        "comment": "Highly recommend",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0123",
+    "name": "Face CreamX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "9176 PKR",
+    "rating": "4.3",
+    "category": "Beauty > Kitchen",
+    "in_stock": "TRUE",
+    "tags": "smart, eco",
+    "reviews": []
+  },
+  {
+    "id": 124,
+    "name": "LED LampPro",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "9295 PKR",
+    "rating": 4.9,
+    "category": "Fashion-Women > Skincare",
+    "in_stock": false,
+    "tags": [
+      "fitness",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Good quality",
+        "stars": 5
+      },
+      {
+        "user": "Noor",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Maryam",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Running ShoesMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "2266 PKR",
+    "rating": "3.3/5",
+    "category": "fashion-women",
+    "in_stock": "Yes",
+    "tags": "eco, fitness, wireless",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0126",
+    "name": "Gaming Mouse",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.8156",
+    "rating": 3.3,
+    "category": "fashion-men",
+    "in_stock": "FALSE",
+    "tags": "smart, wireless",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Could be better",
+        "stars": 5
+      },
+      {
+        "user": "Omar",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Smart Watch",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.7749",
+    "rating": 4.9,
+    "category": "Toys-Audio",
+    "in_stock": "No",
+    "tags": "wireless, home, fitness, bluetooth",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Good quality",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0128",
+    "name": "Running ShoesElite",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.8890",
+    "rating": "4.3/5",
+    "category": "Fashion-Men-Wearable",
+    "in_stock": "Yes",
+    "tags": [
+      "decor",
+      "home",
+      "eco",
+      "style"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Ali",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0129",
+    "name": "Toy CarSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.6538",
+    "rating": 3.9,
+    "category": "Fashion-Men > Novels",
+    "in_stock": "FALSE",
+    "tags": [
+      "smart",
+      "decor"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0130",
+    "name": "LED LampSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.8655",
+    "rating": "3.6",
+    "category": "Electronics-Footwear",
+    "in_stock": "No",
+    "tags": [
+      "smart",
+      "style",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p131",
+    "name": "LED LampSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.2167",
+    "rating": "3.8",
+    "category": "Sports-Audio",
+    "in_stock": true,
+    "tags": "smart, bluetooth, style, fitness",
+    "reviews": []
+  },
+  {
+    "id": 132,
+    "name": "Wireless EarbudsMax",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.3984",
+    "rating": "3.6",
+    "category": "Home Appliances > Educational",
+    "in_stock": "Yes",
+    "tags": [
+      "sports",
+      "fitness",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0133",
+    "name": "BlenderMax",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "9815 PKR",
+    "rating": "3.1/5",
+    "category": "Fashion-Women > Audio",
+    "in_stock": false,
+    "tags": "tech, wireless",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Fast delivery",
+        "stars": 3
+      },
+      {
+        "user": "Zain",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Good quality",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0134",
+    "name": "LED LampMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "4199",
+    "rating": "3.8/5",
+    "category": "Books > Educational",
+    "in_stock": true,
+    "tags": [
+      "smart",
+      "bluetooth"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0135",
+    "name": "BlenderElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.1005",
+    "rating": "3.8/5",
+    "category": "Fashion-Men-Skincare",
+    "in_stock": false,
+    "tags": "wireless, decor, eco",
+    "reviews": []
+  },
+  {
+    "id": "p136",
+    "name": "BlenderPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "9778 PKR",
+    "rating": 4.7,
+    "category": "beauty",
+    "in_stock": "Yes",
+    "tags": [
+      "style",
+      "fitness"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p137",
+    "name": "Running ShoesMax",
+    "description": "Latest model with improved performance.",
+    "price": "1620 PKR",
+    "rating": 3.6,
+    "category": "Sports > Novels",
+    "in_stock": "TRUE",
+    "tags": [
+      "sports",
+      "smart",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 5
+      },
+      {
+        "user": "Sara",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Smart WatchElite",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.3368",
+    "rating": "3.1/5",
+    "category": "Home Appliances-Fitness",
+    "in_stock": "TRUE",
+    "tags": [
+      "tech",
+      "sports",
+      "bluetooth",
+      "home"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 139,
+    "name": "Fiction BookMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "6048 PKR",
+    "rating": "3.8/5",
+    "category": "books",
+    "in_stock": "Yes",
+    "tags": [
+      "fitness",
+      "home",
+      "smart",
+      "sports"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 140,
+    "name": "Toy CarElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.6928",
+    "rating": "4.9",
+    "category": "beauty",
+    "in_stock": "No",
+    "tags": [
+      "decor",
+      "smart",
+      "bluetooth",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Toy CarSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "7246 PKR",
+    "rating": "3.3",
+    "category": "Beauty > Novels",
+    "in_stock": "Yes",
+    "tags": "wireless, style",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Very comfortable",
+        "stars": 3
+      },
+      {
+        "user": "Maryam",
+        "comment": "Could be better",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Smart WatchX",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.5886",
+    "rating": "3.7/5",
+    "category": "Beauty > Novels",
+    "in_stock": true,
+    "tags": [
+      "style",
+      "fitness",
+      "sports",
+      "eco"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Fast delivery",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p143",
+    "name": "Fiction BookSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "1177",
+    "rating": "4.2/5",
+    "category": "fashion-women",
+    "in_stock": "No",
+    "tags": "fitness, smart, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": "p144",
+    "name": "Running ShoesPro",
+    "description": "High quality product with excellent durability.",
+    "price": "6132 PKR",
+    "rating": "4.5/5",
+    "category": "Electronics > Educational",
+    "in_stock": true,
+    "tags": "decor, tech",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Omar",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p145",
+    "name": "Wireless EarbudsX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.3547",
+    "rating": "3.8/5",
+    "category": "Sports > Footwear",
+    "in_stock": true,
+    "tags": [
+      "tech",
+      "smart",
+      "home",
+      "style"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 146,
+    "name": "Fiction BookMax",
+    "description": "Latest model with improved performance.",
+    "price": "1940",
+    "rating": 3.5,
+    "category": "fashion-women",
+    "in_stock": "No",
+    "tags": [
+      "sports",
+      "home",
+      "eco"
+    ],
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Not worth the price",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p147",
+    "name": "Wireless EarbudsX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "8241 PKR",
+    "rating": "4.6/5",
+    "category": "Books-Novels",
+    "in_stock": "FALSE",
+    "tags": [
+      "style",
+      "bluetooth",
+      "sports",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Good quality",
+        "stars": 5
+      },
+      {
+        "user": "Sara",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Ali",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0148",
+    "name": "Fiction BookPro",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.7146",
+    "rating": 4.5,
+    "category": "Home Appliances-Fitness",
+    "in_stock": false,
+    "tags": [
+      "style",
+      "smart",
+      "tech",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p149",
+    "name": "Gaming MouseX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.3200",
+    "rating": 3.8,
+    "category": "Fashion-Men-Novels",
+    "in_stock": "FALSE",
+    "tags": "sports, eco",
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Very comfortable",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Face CreamElite",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.1971",
+    "rating": "4.9/5",
+    "category": "home appliances",
+    "in_stock": "FALSE",
+    "tags": [
+      "wireless",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 5
+      },
+      {
+        "user": "Maryam",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Good quality",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p151",
+    "name": "Wireless EarbudsX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.7256",
+    "rating": 4.5,
+    "category": "Sports-Audio",
+    "in_stock": true,
+    "tags": "eco, home",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Omar",
+        "comment": "Very comfortable",
+        "stars": 3
+      },
+      {
+        "user": "Ali",
+        "comment": "Highly recommend",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p152",
+    "name": "Running ShoesX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "9978 PKR",
+    "rating": "4.3",
+    "category": "Toys-Fitness",
+    "in_stock": true,
+    "tags": [
+      "tech",
+      "home",
+      "fitness"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 153,
+    "name": "Face CreamSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.1460",
+    "rating": "3.3",
+    "category": "sports",
+    "in_stock": "FALSE",
+    "tags": "fitness, style, tech",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Great product!",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Yoga MatElite",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "3505",
+    "rating": "3.7/5",
+    "category": "Home Appliances-Skincare",
+    "in_stock": "FALSE",
+    "tags": [
+      "home",
+      "tech",
+      "style",
+      "bluetooth"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 155,
+    "name": "Smart WatchSeries 7",
+    "description": "Latest model with improved performance.",
+    "price": "2919",
+    "rating": "3.8",
+    "category": "Electronics > Wearable",
+    "in_stock": "Yes",
+    "tags": [
+      "smart",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Very comfortable",
+        "stars": 4
+      },
+      {
+        "user": "Sara",
+        "comment": "Highly recommend",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p156",
+    "name": "Yoga MatPro",
+    "description": "Latest model with improved performance.",
+    "price": "8826",
+    "rating": "3.2/5",
+    "category": "Books-Educational",
+    "in_stock": "No",
+    "tags": [
+      "style",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Poor battery life",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Gaming MouseX",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "6193",
+    "rating": "3.2",
+    "category": "Home Appliances > Kitchen",
+    "in_stock": "Yes",
+    "tags": [
+      "tech",
+      "wireless",
+      "decor",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Smart WatchX",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.3654",
+    "rating": 3.5,
+    "category": "home appliances",
+    "in_stock": true,
+    "tags": "wireless, fitness, home",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Very comfortable",
+        "stars": 5
+      },
+      {
+        "user": "Maryam",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Omar",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p159",
+    "name": "Smart WatchMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "6691 PKR",
+    "rating": 4.1,
+    "category": "Beauty > Kitchen",
+    "in_stock": "Yes",
+    "tags": "bluetooth, tech",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Very comfortable",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Very comfortable",
+        "stars": 5
+      },
+      {
+        "user": "Maryam",
+        "comment": "Good quality",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0160",
+    "name": "Wireless Earbuds",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.3513",
+    "rating": 3.1,
+    "category": "home appliances",
+    "in_stock": "TRUE",
+    "tags": [
+      "sports",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Excellent performance",
+        "stars": 5
+      },
+      {
+        "user": "Usman",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p161",
+    "name": "Wireless EarbudsElite",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "2220 PKR",
+    "rating": 4.9,
+    "category": "beauty",
+    "in_stock": "TRUE",
+    "tags": [
+      "home",
+      "eco",
+      "sports",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Fast delivery",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p162",
+    "name": "LED LampSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "7514",
+    "rating": "3.3",
+    "category": "home appliances",
+    "in_stock": "FALSE",
+    "tags": "eco, sports",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p163",
+    "name": "BlenderX",
+    "description": "Latest model with improved performance.",
+    "price": "1215",
+    "rating": 3.8,
+    "category": "electronics",
+    "in_stock": "TRUE",
+    "tags": "style, decor, eco",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Not worth the price",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Highly recommend",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0164",
+    "name": "Running Shoes",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.5052",
+    "rating": 4.2,
+    "category": "fashion-women",
+    "in_stock": true,
+    "tags": "sports, eco",
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0165",
+    "name": "Smart WatchSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "2835 PKR",
+    "rating": "4.3/5",
+    "category": "fashion-men",
+    "in_stock": false,
+    "tags": [
+      "tech",
+      "smart"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0166",
+    "name": "Toy CarElite",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "2895",
+    "rating": 4.7,
+    "category": "Books-Skincare",
+    "in_stock": "Yes",
+    "tags": "smart, bluetooth, home",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Poor battery life",
+        "stars": 5
+      },
+      {
+        "user": "Noor",
+        "comment": "Highly recommend",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0167",
+    "name": "Face CreamX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "4574 PKR",
+    "rating": "3.8",
+    "category": "Electronics-Skincare",
+    "in_stock": "TRUE",
+    "tags": [
+      "tech",
+      "home",
+      "wireless",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      },
+      {
+        "user": "Omar",
+        "comment": "Poor battery life",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p168",
+    "name": "Running ShoesX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "5991 PKR",
+    "rating": "3.3/5",
+    "category": "Toys > Kitchen",
+    "in_stock": true,
+    "tags": [
+      "home",
+      "sports",
+      "eco",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p169",
+    "name": "Wireless EarbudsX",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "3747 PKR",
+    "rating": 4.9,
+    "category": "Toys > Wearable",
+    "in_stock": "No",
+    "tags": [
+      "wireless",
+      "fitness",
+      "style",
+      "bluetooth"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0170",
+    "name": "Gaming Mouse",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.4778",
+    "rating": 3.5,
+    "category": "Home Appliances > Skincare",
+    "in_stock": "No",
+    "tags": "decor, wireless",
+    "reviews": []
+  },
+  {
+    "id": "p171",
+    "name": "Smart WatchSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.9009",
+    "rating": 3.7,
+    "category": "Fashion-Men-Educational",
+    "in_stock": "FALSE",
+    "tags": "bluetooth, eco, smart, sports",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Ali",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "name": "BlenderX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.8639",
+    "rating": "3.7/5",
+    "category": "Sports > Kitchen",
+    "in_stock": true,
+    "tags": "tech, sports, decor",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Fast delivery",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0173",
+    "name": "Running ShoesX",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.9307",
+    "rating": 4.4,
+    "category": "Home Appliances-Outdoor",
+    "in_stock": "No",
+    "tags": "wireless, sports",
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Great product!",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Poor battery life",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0174",
+    "name": "Toy CarX",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.8549",
+    "rating": 4.4,
+    "category": "Home Appliances > Fitness",
+    "in_stock": "TRUE",
+    "tags": "tech, eco",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "name": "Gaming MouseMax",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "1251 PKR",
+    "rating": "4.1/5",
+    "category": "Sports-Audio",
+    "in_stock": true,
+    "tags": [
+      "smart",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Good quality",
+        "stars": 4
+      },
+      {
+        "user": "Maryam",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Not worth the price",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p176",
+    "name": "Gaming MouseMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "7867",
+    "rating": 3.1,
+    "category": "Fashion-Women-Outdoor",
+    "in_stock": "TRUE",
+    "tags": [
+      "wireless",
+      "decor",
+      "tech",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Excellent performance",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p177",
+    "name": "Smart WatchPro",
+    "description": "Latest model with improved performance.",
+    "price": "2551 PKR",
+    "rating": "4.0/5",
+    "category": "Toys-Audio",
+    "in_stock": "Yes",
+    "tags": [
+      "decor",
+      "fitness",
+      "style"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Not worth the price",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0178",
+    "name": "Fiction BookMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "9204",
+    "rating": "4.1/5",
+    "category": "Beauty-Skincare",
+    "in_stock": "TRUE",
+    "tags": [
+      "tech",
+      "eco",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Excellent performance",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p179",
+    "name": "Running ShoesMax",
+    "description": "Latest model with improved performance.",
+    "price": "7422",
+    "rating": "4.3/5",
+    "category": "beauty",
+    "in_stock": true,
+    "tags": [
+      "home",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Ali",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Maryam",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Gaming MousePro",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "5547 PKR",
+    "rating": 4.1,
+    "category": "toys",
+    "in_stock": "TRUE",
+    "tags": [
+      "wireless",
+      "tech"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Not worth the price",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Yoga MatMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "4903 PKR",
+    "rating": "3.0/5",
+    "category": "books",
+    "in_stock": "FALSE",
+    "tags": "sports, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": "P-0182",
+    "name": "Smart WatchX",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.5402",
+    "rating": "3.8",
+    "category": "home appliances",
+    "in_stock": "Yes",
+    "tags": "style, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": "p183",
+    "name": "BlenderSeries 7",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.5268",
+    "rating": "4.4/5",
+    "category": "Sports > Gaming",
+    "in_stock": "No",
+    "tags": [
+      "style",
+      "bluetooth"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p184",
+    "name": "Yoga MatPro",
+    "description": "Latest model with improved performance.",
+    "price": "1041 PKR",
+    "rating": "3.6",
+    "category": "sports",
+    "in_stock": "TRUE",
+    "tags": "eco, wireless, style",
+    "reviews": []
+  },
+  {
+    "id": "p185",
+    "name": "BlenderSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "5202 PKR",
+    "rating": "4.0",
+    "category": "Fashion-Women-Audio",
+    "in_stock": "Yes",
+    "tags": [
+      "home",
+      "tech",
+      "sports",
+      "smart"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0186",
+    "name": "Face CreamX",
+    "description": "Latest model with improved performance.",
+    "price": "8532 PKR",
+    "rating": "4.0/5",
+    "category": "sports",
+    "in_stock": "TRUE",
+    "tags": "tech, decor, wireless, sports",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Smart WatchMax",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.8458",
+    "rating": "4.1",
+    "category": "Fashion-Women-Educational",
+    "in_stock": "TRUE",
+    "tags": "fitness, smart, eco",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p188",
+    "name": "Smart WatchSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "6314 PKR",
+    "rating": 4.1,
+    "category": "books",
+    "in_stock": "TRUE",
+    "tags": [
+      "eco",
+      "home",
+      "bluetooth"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p189",
+    "name": "BlenderMax",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.8988",
+    "rating": "4.7",
+    "category": "Sports > Kitchen",
+    "in_stock": "No",
+    "tags": [
+      "sports",
+      "fitness",
+      "eco",
+      "bluetooth"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0190",
+    "name": "Face CreamMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "5516 PKR",
+    "rating": "4.3/5",
+    "category": "Fashion-Women-Fitness",
+    "in_stock": "FALSE",
+    "tags": "decor, eco",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p191",
+    "name": "BlenderElite",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.3638",
+    "rating": "3.9",
+    "category": "Home Appliances-Fitness",
+    "in_stock": "FALSE",
+    "tags": [
+      "sports",
+      "fitness",
+      "wireless",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Highly recommend",
+        "stars": 3
+      },
+      {
+        "user": "Ali",
+        "comment": "Poor battery life",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "p192",
+    "name": "Toy CarPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "1792",
+    "rating": "4.0",
+    "category": "Toys-Educational",
+    "in_stock": "No",
+    "tags": [
+      "style",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Fast delivery",
+        "stars": 3
+      },
+      {
+        "user": "Zain",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0193",
+    "name": "Running ShoesElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "5677 PKR",
+    "rating": 3.6,
+    "category": "fashion-men",
+    "in_stock": true,
+    "tags": "smart, decor, eco",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Poor battery life",
+        "stars": 5
+      },
+      {
+        "user": "Omar",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0194",
+    "name": "LED LampPro",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "7090",
+    "rating": 4.0,
+    "category": "Fashion-Men > Novels",
+    "in_stock": "No",
+    "tags": "style, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": 195,
+    "name": "Toy Car",
+    "description": "Latest model with improved performance.",
+    "price": "3662",
+    "rating": "4.8",
+    "category": "beauty",
+    "in_stock": "Yes",
+    "tags": [
+      "sports",
+      "bluetooth",
+      "tech",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Excellent performance",
+        "stars": 4
+      },
+      {
+        "user": "Usman",
+        "comment": "Very comfortable",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0196",
+    "name": "BlenderElite",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "1960",
+    "rating": "3.3",
+    "category": "Books-Novels",
+    "in_stock": "TRUE",
+    "tags": "decor, tech, smart, style",
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Fast delivery",
+        "stars": 5
+      },
+      {
+        "user": "Usman",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Fast delivery",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0197",
+    "name": "Fiction BookElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.2471",
+    "rating": 3.4,
+    "category": "fashion-women",
+    "in_stock": true,
+    "tags": [
+      "wireless",
+      "smart",
+      "eco",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Ali",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Smart WatchPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "4169 PKR",
+    "rating": "4.6/5",
+    "category": "fashion-women",
+    "in_stock": "FALSE",
+    "tags": "home, sports, decor",
+    "reviews": []
+  },
+  {
+    "id": 199,
+    "name": "Running ShoesMax",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "7028",
+    "rating": 4.5,
+    "category": "Home Appliances > Audio",
+    "in_stock": "No",
+    "tags": [
+      "home",
+      "style",
+      "eco",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Excellent performance",
+        "stars": 3
+      },
+      {
+        "user": "Zain",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p200",
+    "name": "Smart WatchMax",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.2821",
+    "rating": "3.1",
+    "category": "Fashion-Men-Kitchen",
+    "in_stock": "FALSE",
+    "tags": [
+      "style",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Not worth the price",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0201",
+    "name": "Toy CarPro",
+    "description": "Latest model with improved performance.",
+    "price": "3747 PKR",
+    "rating": "3.8/5",
+    "category": "Beauty-Footwear",
+    "in_stock": true,
+    "tags": [
+      "smart",
+      "tech",
+      "decor",
+      "eco"
+    ],
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Not worth the price",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0202",
+    "name": "Yoga MatMax",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.7220",
+    "rating": 3.1,
+    "category": "Fashion-Men > Fitness",
+    "in_stock": true,
+    "tags": "home, bluetooth, decor, sports",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Highly recommend",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0203",
+    "name": "BlenderSeries 7",
+    "description": "High quality product with excellent durability.",
+    "price": "3934",
+    "rating": "4.3/5",
+    "category": "Books > Kitchen",
+    "in_stock": true,
+    "tags": "smart, wireless, sports",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Very comfortable",
+        "stars": 3
+      },
+      {
+        "user": "Ali",
+        "comment": "Could be better",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Smart WatchSeries 7",
+    "description": "Latest model with improved performance.",
+    "price": "7491 PKR",
+    "rating": "3.1/5",
+    "category": "Fashion-Women-Outdoor",
+    "in_stock": false,
+    "tags": [
+      "style",
+      "decor",
+      "fitness",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Zain",
+        "comment": "Fast delivery",
+        "stars": 3
+      },
+      {
+        "user": "Sara",
+        "comment": "Highly recommend",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Face CreamX",
+    "description": "High quality product with excellent durability.",
+    "price": "3620 PKR",
+    "rating": "3.1/5",
+    "category": "fashion-women",
+    "in_stock": "Yes",
+    "tags": [
+      "fitness",
+      "sports",
+      "eco",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Not worth the price",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Not worth the price",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Fast delivery",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "name": "BlenderMax",
+    "description": "High quality product with excellent durability.",
+    "price": "4792 PKR",
+    "rating": "4.8/5",
+    "category": "Home Appliances-Fitness",
+    "in_stock": "TRUE",
+    "tags": "sports, tech",
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Not worth the price",
+        "stars": 5
+      },
+      {
+        "user": "Omar",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Usman",
+        "comment": "Very comfortable",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Toy Car",
+    "description": "Latest model with improved performance.",
+    "price": "4284",
+    "rating": "4.1/5",
+    "category": "Fashion-Men-Audio",
+    "in_stock": "No",
+    "tags": "smart, wireless",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Good quality",
+        "stars": 3
+      },
+      {
+        "user": "Hassan",
+        "comment": "Poor battery life",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p208",
+    "name": "Smart Watch",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "1795 PKR",
+    "rating": 3.2,
+    "category": "Fashion-Women > Gaming",
+    "in_stock": false,
+    "tags": "home, bluetooth, eco, sports",
+    "reviews": []
+  },
+  {
+    "id": 209,
+    "name": "Yoga MatElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "4203",
+    "rating": "4.6",
+    "category": "home appliances",
+    "in_stock": false,
+    "tags": "sports, style",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Excellent performance",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "name": "Toy Car",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.8756",
+    "rating": "4.9/5",
+    "category": "Home Appliances > Fitness",
+    "in_stock": "No",
+    "tags": "home, wireless, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": "P-0211",
+    "name": "Face CreamX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "3540",
+    "rating": "4.8",
+    "category": "Sports > Gaming",
+    "in_stock": "FALSE",
+    "tags": "sports, bluetooth",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Poor battery life",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0212",
+    "name": "Toy CarElite",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "9666 PKR",
+    "rating": "3.0",
+    "category": "fashion-men",
+    "in_stock": "No",
+    "tags": "decor, wireless",
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Very comfortable",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Not worth the price",
+        "stars": 3
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0213",
+    "name": "Running ShoesSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "Rs.1979",
+    "rating": 4.3,
+    "category": "Beauty > Novels",
+    "in_stock": "TRUE",
+    "tags": "bluetooth, home, eco, decor",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Not worth the price",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Highly recommend",
+        "stars": 4
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Poor battery life",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p214",
+    "name": "Smart WatchSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "8601",
+    "rating": "4.8",
+    "category": "Fashion-Women > Kitchen",
+    "in_stock": false,
+    "tags": "bluetooth, decor",
+    "reviews": []
+  },
+  {
+    "id": "p215",
+    "name": "Gaming MouseX",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.3538",
+    "rating": "4.9/5",
+    "category": "Home Appliances-Fitness",
+    "in_stock": "FALSE",
+    "tags": [
+      "home",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Highly recommend",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0216",
+    "name": "Gaming MouseElite",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "8972 PKR",
+    "rating": "4.2/5",
+    "category": "fashion-men",
+    "in_stock": true,
+    "tags": "decor, sports",
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Maryam",
+        "comment": "Highly recommend",
+        "stars": 4
+      },
+      {
+        "user": "Sara",
+        "comment": "Excellent performance",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Wireless EarbudsPro",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "5199",
+    "rating": "4.5/5",
+    "category": "Electronics-Wearable",
+    "in_stock": "TRUE",
+    "tags": [
+      "style",
+      "fitness",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Zain",
+        "comment": "Poor battery life",
+        "stars": 3
+      },
+      {
+        "user": "Maryam",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Yoga MatX",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.2907",
+    "rating": "4.0/5",
+    "category": "Home Appliances > Gaming",
+    "in_stock": "No",
+    "tags": "sports, bluetooth",
+    "reviews": []
+  },
+  {
+    "id": 219,
+    "name": "BlenderSeries 7",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "6959",
+    "rating": "3.3",
+    "category": "Home Appliances > Gaming",
+    "in_stock": false,
+    "tags": "bluetooth, wireless",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Fast delivery",
+        "stars": 5
+      },
+      {
+        "user": "Hassan",
+        "comment": "Could be better",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p220",
+    "name": "Fiction Book",
+    "description": "Latest model with improved performance.",
+    "price": "4376",
+    "rating": "3.8/5",
+    "category": "Fashion-Women-Skincare",
+    "in_stock": true,
+    "tags": [
+      "home",
+      "style",
+      "bluetooth",
+      "eco"
+    ],
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Very comfortable",
+        "stars": 5
+      },
+      {
+        "user": "Noor",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Maryam",
+        "comment": "Not worth the price",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0221",
+    "name": "Fiction BookMax",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "3566 PKR",
+    "rating": "3.6/5",
+    "category": "toys",
+    "in_stock": "TRUE",
+    "tags": "home, sports, eco",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Fast delivery",
+        "stars": 5
+      },
+      {
+        "user": "Zain",
+        "comment": "Fast delivery",
+        "stars": 3
+      },
+      {
+        "user": "Sara",
+        "comment": "Poor battery life",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Toy CarMax",
+    "description": "High quality product with excellent durability.",
+    "price": "8510",
+    "rating": "3.0/5",
+    "category": "electronics",
+    "in_stock": false,
+    "tags": [
+      "wireless",
+      "eco",
+      "bluetooth"
+    ],
+    "reviews": [
+      {
+        "user": "Noor",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Highly recommend",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "name": "LED LampSeries 7",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "9308 PKR",
+    "rating": 3.4,
+    "category": "Fashion-Women-Skincare",
+    "in_stock": true,
+    "tags": [
+      "home",
+      "fitness",
+      "wireless"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Very comfortable",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p224",
+    "name": "Face CreamElite",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "5370 PKR",
+    "rating": "4.1/5",
+    "category": "Home Appliances-Kitchen",
+    "in_stock": "TRUE",
+    "tags": [
+      "decor",
+      "eco",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Highly recommend",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p225",
+    "name": "Fiction BookMax",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.8617",
+    "rating": 4.8,
+    "category": "fashion-women",
+    "in_stock": "Yes",
+    "tags": [
+      "wireless",
+      "home",
+      "style"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0226",
+    "name": "Smart Watch",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "5886 PKR",
+    "rating": 4.9,
+    "category": "toys",
+    "in_stock": "Yes",
+    "tags": "decor, eco, home, style",
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Omar",
+        "comment": "Highly recommend",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Good quality",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "P-0227",
+    "name": "Running ShoesX",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "7562",
+    "rating": 4.8,
+    "category": "Electronics-Audio",
+    "in_stock": "FALSE",
+    "tags": "decor, wireless",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Not worth the price",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0228",
+    "name": "BlenderX",
+    "description": "Latest model with improved performance.",
+    "price": "Rs.4012",
+    "rating": 5.0,
+    "category": "Electronics > Kitchen",
+    "in_stock": "FALSE",
+    "tags": [
+      "eco",
+      "home",
+      "style"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0229",
+    "name": "Yoga MatPro",
+    "description": "High quality product with excellent durability.",
+    "price": "2753 PKR",
+    "rating": "3.9/5",
+    "category": "beauty",
+    "in_stock": true,
+    "tags": "home, smart, wireless, eco",
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      },
+      {
+        "user": "Ali",
+        "comment": "Good quality",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "name": "Toy CarSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "5651 PKR",
+    "rating": 3.2,
+    "category": "books",
+    "in_stock": "TRUE",
+    "tags": [
+      "tech",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Very comfortable",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "name": "Running ShoesMax",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "3158 PKR",
+    "rating": "3.7/5",
+    "category": "Home Appliances > Footwear",
+    "in_stock": "Yes",
+    "tags": [
+      "style",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Highly recommend",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 232,
+    "name": "Wireless EarbudsPro",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "5431 PKR",
+    "rating": 4.8,
+    "category": "Home Appliances-Audio",
+    "in_stock": "Yes",
+    "tags": "sports, smart, decor, eco",
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Maryam",
+        "comment": "Color is not the same as shown",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": "P-0233",
+    "name": "Toy CarX",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "7028",
+    "rating": "3.6",
+    "category": "Fashion-Women > Audio",
+    "in_stock": "Yes",
+    "tags": "bluetooth, home, wireless",
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Poor battery life",
+        "stars": 4
+      },
+      {
+        "user": "Fatima",
+        "comment": "Color is not the same as shown",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0234",
+    "name": "Fiction Book",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.1530",
+    "rating": 4.6,
+    "category": "Home Appliances > Educational",
+    "in_stock": false,
+    "tags": [
+      "style",
+      "bluetooth",
+      "decor",
+      "eco"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "p235",
+    "name": "Toy CarPro",
+    "description": "Latest model with improved performance.",
+    "price": "1400",
+    "rating": 4.3,
+    "category": "Fashion-Men-Wearable",
+    "in_stock": "FALSE",
+    "tags": [
+      "home",
+      "sports",
+      "bluetooth",
+      "eco"
+    ],
+    "reviews": [
+      {
+        "user": "Fatima",
+        "comment": "Highly recommend",
+        "stars": 5
+      },
+      {
+        "user": "Sara",
+        "comment": "Good quality",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "P-0236",
+    "name": "Toy CarMax",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "Rs.3052",
+    "rating": "4.1",
+    "category": "Home Appliances > Skincare",
+    "in_stock": "No",
+    "tags": "fitness, decor, eco, wireless",
+    "reviews": []
+  },
+  {
+    "id": 237,
+    "name": "Wireless Earbuds",
+    "description": "Latest model with improved performance.",
+    "price": "3582 PKR",
+    "rating": "4.7",
+    "category": "Home Appliances > Footwear",
+    "in_stock": false,
+    "tags": [
+      "tech",
+      "eco",
+      "home",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 238,
+    "name": "Fiction BookPro",
+    "description": "Latest model with improved performance.",
+    "price": "3568",
+    "rating": 3.2,
+    "category": "beauty",
+    "in_stock": "Yes",
+    "tags": [
+      "wireless",
+      "smart"
+    ],
+    "reviews": [
+      {
+        "user": "Sara",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Great product!",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "name": "Gaming MousePro",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "2009",
+    "rating": 3.3,
+    "category": "Fashion-Women-Novels",
+    "in_stock": false,
+    "tags": [
+      "sports",
+      "eco",
+      "decor",
+      "wireless"
+    ],
+    "reviews": []
+  },
+  {
+    "id": 240,
+    "name": "Smart Watch",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "5031 PKR",
+    "rating": "3.1",
+    "category": "Fashion-Women > Educational",
+    "in_stock": false,
+    "tags": [
+      "eco",
+      "tech",
+      "fitness"
+    ],
+    "reviews": [
+      {
+        "user": "Usman",
+        "comment": "Great product!",
+        "stars": 3
+      },
+      {
+        "user": "Fatima",
+        "comment": "Good quality",
+        "stars": 5
+      },
+      {
+        "user": "Zain",
+        "comment": "Could be better",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p241",
+    "name": "LED LampSeries 7",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "5555 PKR",
+    "rating": "4.2",
+    "category": "fashion-women",
+    "in_stock": true,
+    "tags": [
+      "smart",
+      "wireless"
+    ],
+    "reviews": []
+  },
+  {
+    "id": "P-0242",
+    "name": "Running Shoes",
+    "description": "Eco-friendly materials, lightweight and stylish.",
+    "price": "9971 PKR",
+    "rating": "4.5",
+    "category": "sports",
+    "in_stock": "Yes",
+    "tags": "eco, style, fitness",
+    "reviews": []
+  },
+  {
+    "id": "P-0243",
+    "name": "Gaming MouseElite",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "6102 PKR",
+    "rating": "3.6/5",
+    "category": "Home Appliances-Novels",
+    "in_stock": "No",
+    "tags": "bluetooth, fitness, eco",
+    "reviews": [
+      {
+        "user": "Omar",
+        "comment": "Not worth the price",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "name": "LED LampElite",
+    "description": "Perfect for daily use, available in multiple sizes.",
+    "price": "4896 PKR",
+    "rating": "3.3/5",
+    "category": "sports",
+    "in_stock": true,
+    "tags": [
+      "decor",
+      "sports",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Ayesha",
+        "comment": "Color is not the same as shown",
+        "stars": 5
+      },
+      {
+        "user": "Ayesha",
+        "comment": "Great product!",
+        "stars": 4
+      },
+      {
+        "user": "Hassan",
+        "comment": "Poor battery life",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "name": "LED LampSeries 7",
+    "description": "Provides comfort and performance at an affordable price.",
+    "price": "Rs.1100",
+    "rating": 5.0,
+    "category": "Fashion-Men > Skincare",
+    "in_stock": "TRUE",
+    "tags": [
+      "smart",
+      "tech",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Hassan",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "name": "Toy Car",
+    "description": "Latest model with improved performance.",
+    "price": "1785",
+    "rating": "4.9/5",
+    "category": "Toys > Outdoor",
+    "in_stock": "Yes",
+    "tags": "smart, sports",
+    "reviews": []
+  },
+  {
+    "id": 247,
+    "name": "Face CreamPro",
+    "description": "Latest model with improved performance.",
+    "price": "5695 PKR",
+    "rating": 3.8,
+    "category": "beauty",
+    "in_stock": true,
+    "tags": [
+      "wireless",
+      "bluetooth",
+      "home"
+    ],
+    "reviews": [
+      {
+        "user": "Zain",
+        "comment": "Good quality",
+        "stars": 4
+      },
+      {
+        "user": "Usman",
+        "comment": "Poor battery life",
+        "stars": 4
+      }
+    ]
+  },
+  {
+    "id": "p248",
+    "name": "Fiction BookElite",
+    "description": "High quality product with excellent durability.",
+    "price": "Rs.4162",
+    "rating": "4.9",
+    "category": "fashion-women",
+    "in_stock": "FALSE",
+    "tags": [
+      "sports",
+      "wireless",
+      "home",
+      "decor"
+    ],
+    "reviews": [
+      {
+        "user": "Maryam",
+        "comment": "Fast delivery",
+        "stars": 3
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "name": "Fiction BookElite",
+    "description": "Latest model with improved performance.",
+    "price": "9698",
+    "rating": "4.6",
+    "category": "Sports > Audio",
+    "in_stock": "TRUE",
+    "tags": [
+      "tech",
+      "sports"
+    ],
+    "reviews": [
+      {
+        "user": "Ali",
+        "comment": "Fast delivery",
+        "stars": 4
+      },
+      {
+        "user": "Noor",
+        "comment": "Good quality",
+        "stars": 5
+      },
+      {
+        "user": "Fatima",
+        "comment": "Excellent performance",
+        "stars": 5
+      }
+    ]
+  },
+  {
+    "id": "p250",
+    "name": "Face CreamMax",
+    "description": "Latest model with improved performance.",
+    "price": "8738 PKR",
+    "rating": "4.8/5",
+    "category": "Sports > Educational",
+    "in_stock": "No",
+    "tags": "home, decor, fitness",
+    "reviews": []
+  }
+]
